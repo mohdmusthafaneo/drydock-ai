@@ -10,6 +10,11 @@ import type {
   LifecycleTransition,
 } from "@/lib/delivery-analysis/lifecycle-types";
 import type { OverviewDerivedPack } from "@/lib/store/mock/overview-derived";
+import {
+  CONNEXUS_LIFECYCLE_ISSUES,
+  CONNEXUS_LIFECYCLE_PULLED_AT,
+  CONNEXUS_LIFECYCLE_SITE_URL,
+} from "@/lib/store/mock/connexus-lifecycle-data";
 
 const ASSIGNEE_POOL: Record<string, string[]> = {
   AVENGERS: ["Alex Rivera", "Jordan Lee", "Sam Okonkwo", "Priya Shah"],
@@ -278,6 +283,42 @@ export function buildMockLifecycleSnapshot(
     nowIso?: string;
   } = {},
 ): LifecycleSnapshot {
+  if (derived.projectKey === "CX") {
+    const nowIso = opts.nowIso ?? CONNEXUS_LIFECYCLE_PULLED_AT;
+    const siteUrl = derived.jiraSiteUrl || CONNEXUS_LIFECYCLE_SITE_URL;
+    const baseBrowse = siteUrl.replace(/\/$/, "");
+    const issues = CONNEXUS_LIFECYCLE_ISSUES.map((raw) =>
+      enrichLifecycleIssue(
+        {
+          key: raw.key,
+          summary: raw.summary,
+          issueType: raw.issueType,
+          status: raw.status,
+          priority: raw.priority,
+          projectKey: "CX",
+          teamKey: "CONNEXUS",
+          teamName: "Connexus",
+          assignee: raw.assignee,
+          created: raw.created,
+          resolutionDate: raw.resolutionDate,
+          storyPoints: raw.storyPoints,
+          transitions: raw.transitions,
+          jiraUrl: `${baseBrowse}/browse/${raw.key}`,
+        },
+        { nowIso },
+      ),
+    );
+    return buildLifecycleSnapshotFromIssues(issues, {
+      range: opts.range ?? "90d",
+      projectKey: "CX",
+      siteUrl,
+      nowIso,
+      sampleCapped: false,
+      transitionsInferred: false,
+      source: "jira_sample",
+    });
+  }
+
   const nowIso = opts.nowIso ?? derived.lastSyncAt ?? new Date().toISOString();
   const nowMs = Date.parse(nowIso);
   const sprintId = opts.sprintId || derived.defaultSprintId;

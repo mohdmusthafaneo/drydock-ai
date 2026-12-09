@@ -11,7 +11,7 @@ import type {
 } from "@/lib/delivery-analysis/lifecycle-types";
 
 export const AGING_WIP_THRESHOLD_DAYS = 7;
-export const LIFECYCLE_ISSUE_CAP = 200;
+export const LIFECYCLE_ISSUE_CAP = 500;
 
 const QA_STATUS_RE =
   /\b(qa|test|testing|ready for test|ready for testing|in review|code review|peer review)\b/i;
