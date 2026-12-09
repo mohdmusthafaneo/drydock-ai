@@ -37,12 +37,15 @@ function daysAgoIso(now: number, days: number, hourOffset = 0): string {
   return new Date(now - (days * 24 + hourOffset) * 60 * 60 * 1000).toISOString();
 }
 
+type ReworkBounceKind = "in_test_reopened" | "done_to_todo" | "ready_for_testing_to_todo";
+
 function synthesizeTransitions(input: {
   key: string;
   status: string;
   created: string;
   resolutionDate?: string;
   nowIso: string;
+  reworkBounce?: ReworkBounceKind;
 }): LifecycleTransition[] {
   const h = hashKey(input.key);
   const createdMs = Date.parse(input.created);
@@ -81,12 +84,36 @@ function synthesizeTransitions(input: {
   }
 
   if (doneAt) {
-    const lastFrom =
-      transitions[transitions.length - 1]?.to === "Testing" ||
-      transitions[transitions.length - 1]?.to === "Ready for Testing"
-        ? transitions[transitions.length - 1]!.to
-        : "In Progress";
-    transitions.push({ from: lastFrom, to: "Done", at: doneAt });
+    if (input.reworkBounce === "in_test_reopened") {
+      transitions.push(
+        { from: "Testing", to: "In Test", at: new Date(createdMs + span * 0.65).toISOString() },
+        { from: "In Test", to: "Reopened", at: new Date(createdMs + span * 0.72).toISOString() },
+        { from: "Reopened", to: "In Progress", at: new Date(createdMs + span * 0.78).toISOString() },
+        { from: "In Progress", to: "In Test", at: new Date(createdMs + span * 0.9).toISOString() },
+        { from: "In Test", to: "Done", at: doneAt },
+      );
+    } else if (input.reworkBounce === "done_to_todo") {
+      transitions.push(
+        { from: "Testing", to: "Done", at: new Date(createdMs + span * 0.7).toISOString() },
+        { from: "Done", to: "To Do", at: new Date(createdMs + span * 0.76).toISOString() },
+        { from: "To Do", to: "In Progress", at: new Date(createdMs + span * 0.82).toISOString() },
+        { from: "In Progress", to: "Done", at: doneAt },
+      );
+    } else if (input.reworkBounce === "ready_for_testing_to_todo") {
+      transitions.push(
+        { from: "Testing", to: "Ready for Testing", at: new Date(createdMs + span * 0.64).toISOString() },
+        { from: "Ready for Testing", to: "To Do", at: new Date(createdMs + span * 0.72).toISOString() },
+        { from: "To Do", to: "In Progress", at: new Date(createdMs + span * 0.8).toISOString() },
+        { from: "In Progress", to: "Done", at: doneAt },
+      );
+    } else {
+      const lastFrom =
+        transitions[transitions.length - 1]?.to === "Testing" ||
+        transitions[transitions.length - 1]?.to === "Ready for Testing"
+          ? transitions[transitions.length - 1]!.to
+          : "In Progress";
+      transitions.push({ from: lastFrom, to: "Done", at: doneAt });
+    }
   } else if (
     !status.includes("test") &&
     !status.includes("progress") &&
@@ -176,8 +203,18 @@ function buildResolvedIssues(
   const teams = teamKey
     ? [teamKey]
     : ["AVENGERS", "APEX", "DARK", "MOBILE"];
-  const count = 36;
+  const count = 35;
   const issues: LifecycleIssue[] = [];
+
+  // 5 of 35 resolved tickets bounce back (14.3% rework / 85.7% First-Time-Right,
+  // matching the Connexus 90d dump's 14.4% rework / 85.6% FTR split).
+  const reworkSchedule: Record<number, ReworkBounceKind> = {
+    2: "in_test_reopened",
+    9: "ready_for_testing_to_todo",
+    16: "in_test_reopened",
+    23: "done_to_todo",
+    30: "ready_for_testing_to_todo",
+  };
 
   for (let i = 0; i < count; i++) {
     const team = teams[i % teams.length]!;
@@ -197,6 +234,7 @@ function buildResolvedIssues(
       created,
       resolutionDate,
       nowIso,
+      reworkBounce: reworkSchedule[i],
     });
     const jiraUrl = siteUrl
       ? `${siteUrl.replace(/\/$/, "")}/browse/${key}`

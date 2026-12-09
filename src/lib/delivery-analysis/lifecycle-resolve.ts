@@ -30,6 +30,10 @@ export function resolveLifecycleSnapshot(input: {
         agingWipCount: 0,
         agingWipPct: null,
         agingThresholdDays: 7,
+        firstTimeRightCount: 0,
+        reworkCount: 0,
+        firstTimeRightPct: null,
+        reworkPct: null,
         sampleSize: 0,
         sampleCapped: false,
         rangeLabel:
@@ -66,6 +70,10 @@ export function resolveLifecycleSnapshot(input: {
         agingWipCount: 0,
         agingWipPct: null,
         agingThresholdDays: 7,
+        firstTimeRightCount: 0,
+        reworkCount: 0,
+        firstTimeRightPct: null,
+        reworkPct: null,
         sampleSize: 0,
         sampleCapped: false,
         rangeLabel:

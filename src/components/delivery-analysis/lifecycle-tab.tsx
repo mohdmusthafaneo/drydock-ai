@@ -86,6 +86,7 @@ function LifecycleKpiStrip({ lifecycle }: { lifecycle: LifecycleSnapshot }) {
   const items: Array<{
     label: string;
     value: string;
+    subtext?: string;
     tip: string;
   }> = [
     {
@@ -116,6 +117,18 @@ function LifecycleKpiStrip({ lifecycle }: { lifecycle: LifecycleSnapshot }) {
           : String(kpis.agingWipCount),
       tip: `Open work with no status change for ≥${kpis.agingThresholdDays} days.`,
     },
+    {
+      label: "First-time-right",
+      value:
+        kpis.firstTimeRightPct != null
+          ? `${kpis.firstTimeRightPct.toFixed(1)}%`
+          : "—",
+      subtext:
+        kpis.reworkPct != null
+          ? `${kpis.reworkPct.toFixed(1)}% rework (${kpis.reworkCount}/${kpis.firstTimeRightCount + kpis.reworkCount})`
+          : undefined,
+      tip: "Completed tickets that flowed cleanly to Done without bouncing back (In Test → Reopened, Done → To Do, Ready for Testing → To Do).",
+    },
   ];
 
   return (
@@ -127,7 +140,7 @@ function LifecycleKpiStrip({ lifecycle }: { lifecycle: LifecycleSnapshot }) {
           evidenceSource={`${evidence} · ${kpis.sampleSize} issues${kpis.sampleCapped ? " (capped)" : ""}`}
         />
       </div>
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
         {items.map((item) => (
           <div
             key={item.label}
@@ -140,6 +153,11 @@ function LifecycleKpiStrip({ lifecycle }: { lifecycle: LifecycleSnapshot }) {
             <p className="text-xl font-semibold tabular-nums text-primary">
               {item.value}
             </p>
+            {item.subtext ? (
+              <p className="mt-0.5 text-[11px] tabular-nums text-muted">
+                {item.subtext}
+              </p>
+            ) : null}
           </div>
         ))}
       </div>
@@ -426,6 +444,14 @@ function TicketRow({ issue }: { issue: LifecycleIssue }) {
           <Badge variant="warning" className="ml-1 align-middle">
             risk
           </Badge>
+        ) : null}
+        {issue.hadRework ? (
+          <span
+            className="ml-1 inline-flex align-middle"
+            title={issue.reworkReasons?.join(" · ") ?? "Bounced back in workflow"}
+          >
+            <Badge variant="warning">rework</Badge>
+          </span>
         ) : null}
       </td>
       <td className="max-w-[16rem] truncate px-3 py-2 align-top text-secondary" title={issue.summary}>

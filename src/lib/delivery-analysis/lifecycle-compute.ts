@@ -150,6 +150,31 @@ export function computeTimeInStatusHours(
   return hours;
 }
 
+const REOPENED_STATUS_RE = /\breopened?\b/i;
+
+export function detectReworkTransitions(
+  transitions: LifecycleTransition[],
+  doneStatusNames: string[] = [],
+  blockedStatusName?: string,
+): string[] {
+  const reasons = new Set<string>();
+  for (const t of transitions) {
+    const fromCat = t.from
+      ? categorizeStatus(t.from, doneStatusNames, blockedStatusName)
+      : null;
+    const toCat = categorizeStatus(t.to, doneStatusNames, blockedStatusName);
+
+    if (REOPENED_STATUS_RE.test(t.to)) {
+      reasons.add(`${t.from ?? "Unknown"} → ${t.to}`);
+    } else if (fromCat === "done" && toCat !== "done") {
+      reasons.add(`${t.from} → ${t.to}`);
+    } else if (fromCat === "qa" && toCat === "todo") {
+      reasons.add(`${t.from} → ${t.to}`);
+    }
+  }
+  return [...reasons];
+}
+
 export function enrichLifecycleIssue(
   input: {
     key: string;
@@ -230,6 +255,12 @@ export function enrichLifecycleIssue(
     ageHours = hoursBetween(lastAt, nowIso);
   }
 
+  const reworkReasons = detectReworkTransitions(
+    input.transitions,
+    doneStatusNames,
+    blockedStatusName,
+  );
+
   return {
     key: input.key,
     summary: input.summary,
@@ -255,6 +286,8 @@ export function enrichLifecycleIssue(
       nowIso,
     ),
     metricGaps: metricGaps.length > 0 ? metricGaps : undefined,
+    hadRework: reworkReasons.length > 0,
+    reworkReasons: reworkReasons.length > 0 ? reworkReasons : undefined,
     riskReason: input.riskReason,
     jiraUrl: input.jiraUrl,
   };
@@ -379,6 +412,20 @@ export function buildLifecycleKpis(
       Date.parse(i.resolutionDate) >= Date.parse(rangeStart),
   ).length;
 
+  const completed = issues.filter(
+    (i) => i.statusCategory === "done" || Boolean(i.resolutionDate),
+  );
+  const reworkCount = completed.filter((i) => i.hadRework).length;
+  const firstTimeRightCount = completed.length - reworkCount;
+  const firstTimeRightPct =
+    completed.length > 0
+      ? Math.round((firstTimeRightCount / completed.length) * 1000) / 10
+      : null;
+  const reworkPct =
+    completed.length > 0
+      ? Math.round((reworkCount / completed.length) * 1000) / 10
+      : null;
+
   return {
     medianCycleHours: median(cycleHours),
     medianLeadHours: median(leadHours),
@@ -393,6 +440,10 @@ export function buildLifecycleKpis(
     agingWipPct:
       open.length > 0 ? Math.round((aging.length / open.length) * 100) : null,
     agingThresholdDays,
+    firstTimeRightCount,
+    reworkCount,
+    firstTimeRightPct,
+    reworkPct,
     sampleSize: issues.length,
     sampleCapped: opts.sampleCapped,
     rangeLabel: rangeLabel(opts.range),

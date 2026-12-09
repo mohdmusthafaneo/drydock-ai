@@ -42,6 +42,10 @@ export type LifecycleIssue = {
   timeInStatusHours: Record<string, number>;
   /** Why cycle/lead is missing — surfaced so nothing is silently suppressed. */
   metricGaps?: string[];
+  /** True when the ticket bounced back in workflow (e.g. Reopened, Done → To Do, Ready for Testing → To Do). */
+  hadRework?: boolean;
+  /** Specific bounce-back transitions observed in changelog. */
+  reworkReasons?: string[];
   /** Optional schedule-risk reason when issue is also at-risk evidence. */
   riskReason?: string;
   jiraUrl?: string;
@@ -74,6 +78,14 @@ export type LifecycleKpis = {
   agingWipPct: number | null;
   /** Days threshold used for aging WIP. */
   agingThresholdDays: number;
+  /** Completed tickets that flowed cleanly to Done without bounce-backs. */
+  firstTimeRightCount: number;
+  /** Completed tickets that bounced back (Reopened, Done → To Do, Ready for Testing → To Do). */
+  reworkCount: number;
+  /** Percentage of completed tickets that were First-Time-Right (0-100, 1 decimal). */
+  firstTimeRightPct: number | null;
+  /** Percentage of completed tickets that had rework/bounce-backs (0-100, 1 decimal). */
+  reworkPct: number | null;
   sampleSize: number;
   sampleCapped: boolean;
   rangeLabel: string;
