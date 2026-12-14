@@ -9,7 +9,10 @@ import { mockCertificate } from "@/lib/store/mock/certificate";
 import { mockStandard } from "@/lib/store/mock/standard";
 import { mockEscapes } from "@/lib/store/mock/escapes";
 import { mockQa } from "@/lib/store/mock/qa";
-import { mockCodeAnalysis } from "@/lib/store/mock/code-analysis";
+import {
+  connexusCodeAnalysis,
+  mockCodeAnalysis,
+} from "@/lib/store/mock/code-analysis";
 import { buildMockDeliveryAnalysisFromDerived } from "@/lib/store/mock/delivery-analysis";
 import { buildMockProductivityForOrg } from "@/lib/store/mock/productivity";
 import { mockObservability } from "@/lib/store/mock/observability";
@@ -36,15 +39,45 @@ const CONNEXUS_PACK =
 
 const CONNEXUS_REPOS = [
   {
-    id: "connexus-platform",
-    name: "connexus-platform",
-    fullName: "neoito/connexus-platform",
+    id: "connexus-web-api",
+    name: "connexus-web-api",
+    fullName: "Connexus-inc/connexus-web-api",
+  },
+  {
+    id: "connexus-web-client",
+    name: "connexus-web-client",
+    fullName: "Connexus-inc/connexus-web-client",
+  },
+  {
+    id: "connexus-ai-contract-processor",
+    name: "connexus-ai-contract-processor",
+    fullName: "Connexus-inc/connexus-ai-contract-processor",
+  },
+  {
+    id: "bulk-upload-service-api",
+    name: "bulk-upload-service-api",
+    fullName: "Connexus-inc/bulk-upload-service-api",
+  },
+  {
+    id: "sow-ai-processor",
+    name: "sow-ai-processor",
+    fullName: "Connexus-inc/sow-ai-processor",
+  },
+  {
+    id: "file_conversion-service",
+    name: "file_conversion-service",
+    fullName: "Connexus-inc/file_conversion-service",
+  },
+  {
+    id: "connexus-qa-automation",
+    name: "connexus-qa-automation",
+    fullName: "Connexus-inc/connexus-qa-automation",
   },
 ] as const;
 
 const CONNEXUS_SERVICES = [
-  { id: "connexus-api", name: "connexus-api" },
-  { id: "connexus-web", name: "connexus-web" },
+  { id: "connexus-web-api", name: "connexus-web-api" },
+  { id: "connexus-web-client", name: "connexus-web-client" },
 ] as const;
 
 function assembleSeed(input: {
@@ -54,6 +87,7 @@ function assembleSeed(input: {
   dimensions: AppData["dimensions"];
   settings: AppData["settings"];
   productivityOrg: "tpt" | "connexus";
+  codeAnalysis: AppData["codeAnalysis"];
 }): AppData {
   return {
     meta: {
@@ -71,7 +105,7 @@ function assembleSeed(input: {
     standard: mockStandard,
     escapes: mockEscapes,
     qa: mockQa,
-    codeAnalysis: mockCodeAnalysis,
+    codeAnalysis: input.codeAnalysis,
     deliveryAnalysis: buildMockDeliveryAnalysisFromDerived(input.derived),
     productivity: buildMockProductivityForOrg(input.derived, input.productivityOrg),
     observability: mockObservability,
@@ -94,6 +128,7 @@ export function seedTptAppData(): AppData {
     dimensions: buildMockDimensions(TPT_PACK),
     settings: buildMockSettings(TPT_PACK),
     productivityOrg: "tpt",
+    codeAnalysis: mockCodeAnalysis,
   });
 }
 
@@ -113,6 +148,7 @@ export function seedConnexusAppData(): AppData {
     }),
     settings: buildMockSettings(CONNEXUS_PACK, CONNEXUS_SETTINGS_MEMBERS),
     productivityOrg: "connexus",
+    codeAnalysis: connexusCodeAnalysis,
   });
 }
 

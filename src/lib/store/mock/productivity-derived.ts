@@ -3866,1793 +3866,3443 @@ export const CONNEXUS_PRODUCTIVITY_DERIVED = {
   "projectKey": "CX",
   "contributors": [
     {
-      "id": "cx-jordan",
-      "displayName": "Jordan Lee",
-      "githubHandle": "jordan.lee",
-      "jiraName": "Jordan Lee",
+      "id": "cx-ajay-dev-m",
+      "displayName": "Ajay Dev M",
+      "githubHandle": "ajay-dev-m",
+      "jiraName": "Ajay Dev M",
       "teamKey": "CONNEXUS",
-      "avatarInitials": "JL"
+      "avatarInitials": "AD"
     },
     {
-      "id": "cx-samira",
-      "displayName": "Samira Khan",
-      "githubHandle": "samira.k",
-      "jiraName": "Samira Khan",
+      "id": "cx-athulnath-maker",
+      "displayName": "Athulnath Maker",
+      "githubHandle": "athulnath-maker",
+      "jiraName": "Athulnath Maker",
       "teamKey": "CONNEXUS",
-      "avatarInitials": "SK"
+      "avatarInitials": "AM"
     },
     {
-      "id": "cx-alex",
-      "displayName": "Alex Chen",
-      "githubHandle": "alex.chen",
-      "jiraName": "Alex Chen",
+      "id": "cx-basimneoito",
+      "displayName": "Basimneoito",
+      "githubHandle": "basimneoito",
+      "jiraName": "Basimneoito",
       "teamKey": "CONNEXUS",
-      "avatarInitials": "AC"
+      "avatarInitials": "B"
     },
     {
-      "id": "cx-morgan",
-      "displayName": "Morgan Torres",
-      "githubHandle": "morgan.t",
-      "jiraName": "Morgan Torres",
+      "id": "cx-coryconnexus",
+      "displayName": "Coryconnexus",
+      "githubHandle": "coryconnexus",
+      "jiraName": "Coryconnexus",
       "teamKey": "CONNEXUS",
-      "avatarInitials": "MT"
+      "avatarInitials": "C"
     },
     {
-      "id": "cx-priya",
-      "displayName": "Priya Nair",
-      "githubHandle": "priya.nair",
-      "jiraName": "Priya Nair",
+      "id": "cx-cursor-bot-",
+      "displayName": "Cursor Bot",
+      "githubHandle": "cursor[bot]",
+      "jiraName": "Cursor Bot",
       "teamKey": "CONNEXUS",
-      "avatarInitials": "PN"
+      "avatarInitials": "CB"
+    },
+    {
+      "id": "cx-github-actions-bot-",
+      "displayName": "Github Actions Bot",
+      "githubHandle": "github-actions[bot]",
+      "jiraName": "Github Actions Bot",
+      "teamKey": "CONNEXUS",
+      "avatarInitials": "GA"
+    },
+    {
+      "id": "cx-rakhesh-neoito",
+      "displayName": "Rakhesh NeoITO",
+      "githubHandle": "Rakhesh-NeoITO",
+      "jiraName": "Rakhesh NeoITO",
+      "teamKey": "CONNEXUS",
+      "avatarInitials": "RN"
+    },
+    {
+      "id": "cx-rameshpr-neoito",
+      "displayName": "Rameshpr Neoito",
+      "githubHandle": "rameshpr-neoito",
+      "jiraName": "Rameshpr Neoito",
+      "teamKey": "CONNEXUS",
+      "avatarInitials": "RN"
+    },
+    {
+      "id": "cx-rjvysakh",
+      "displayName": "Rjvysakh",
+      "githubHandle": "rjvysakh",
+      "jiraName": "Rjvysakh",
+      "teamKey": "CONNEXUS",
+      "avatarInitials": "R"
+    },
+    {
+      "id": "cx-shakirckneoito",
+      "displayName": "Shakirckneoito",
+      "githubHandle": "shakirckneoito",
+      "jiraName": "Shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "avatarInitials": "S"
+    },
+    {
+      "id": "cx-varunw92",
+      "displayName": "Varunw92",
+      "githubHandle": "varunw92",
+      "jiraName": "Varunw92",
+      "teamKey": "CONNEXUS",
+      "avatarInitials": "V"
     }
   ],
   "pullRequests": [
     {
-      "id": "pr-connexus-448",
-      "number": 448,
-      "title": "reduce flaky e2e waits",
-      "url": "https://github.com/neoito/connexus-platform/pull/448",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
+      "id": "pr-connexus-connexus-web-api-2721",
+      "number": 2721,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2721",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-28T12:33:00.000Z",
-      "firstReviewAt": "2026-08-30T23:13:16.816Z",
-      "mergedAt": "2026-09-01T17:27:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 368,
-      "deletions": 104,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-100"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-449",
-      "number": 449,
-      "title": "tighten CORS allowlist",
-      "url": "https://github.com/neoito/connexus-platform/pull/449",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-09-03T10:37:00.000Z",
-      "firstReviewAt": "2026-09-05T05:29:10.524Z",
-      "mergedAt": "2026-09-05T15:05:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-samira"
-      ],
-      "additions": 402,
-      "deletions": 176,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-101"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-452",
-      "number": 452,
-      "title": "cleanup dead feature flags",
-      "url": "https://github.com/neoito/connexus-platform/pull/452",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-29T14:42:00.000Z",
-      "firstReviewAt": "2026-09-01T00:43:36.704Z",
-      "mergedAt": "2026-09-01T16:56:00.000Z",
-      "reviewerIds": [
-        "cx-priya"
-      ],
-      "additions": 99,
-      "deletions": 56,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-102"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-453",
-      "number": 453,
-      "title": "auth session refresh",
-      "url": "https://github.com/neoito/connexus-platform/pull/453",
-      "repo": "connexus-platform",
-      "authorId": "cx-jordan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-27T09:15:00.000Z",
-      "firstReviewAt": "2026-08-27T14:31:00.000Z",
-      "mergedAt": "2026-08-27T15:31:00.000Z",
-      "reviewerIds": [
-        "cx-alex",
-        "cx-samira"
-      ],
-      "additions": 236,
-      "deletions": 101,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-103",
-        "CX-104"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-455",
-      "number": 455,
-      "title": "harden rate limiter",
-      "url": "https://github.com/neoito/connexus-platform/pull/455",
-      "repo": "connexus-platform",
-      "authorId": "cx-jordan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-09-04T14:36:00.000Z",
-      "firstReviewAt": "2026-09-04T15:36:00.000Z",
-      "mergedAt": "2026-09-04T11:50:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 71,
-      "deletions": 21,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-105"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-456",
-      "number": 456,
-      "title": "fix mobile deep link",
-      "url": "https://github.com/neoito/connexus-platform/pull/456",
-      "repo": "connexus-platform",
-      "authorId": "cx-samira",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-27T10:42:00.000Z",
-      "firstReviewAt": "2026-08-28T17:24:05.150Z",
-      "mergedAt": "2026-09-01T13:39:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-priya"
-      ],
-      "additions": 269,
-      "deletions": 155,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-106"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-458",
-      "number": 458,
-      "title": "harden rate limiter",
-      "url": "https://github.com/neoito/connexus-platform/pull/458",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-09-01T10:18:00.000Z",
-      "firstReviewAt": "2026-09-02T09:18:00.000Z",
-      "mergedAt": "2026-09-02T10:18:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 450,
-      "deletions": 49,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-107"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-459",
-      "number": 459,
-      "title": "fix payment webhook retry",
-      "url": "https://github.com/neoito/connexus-platform/pull/459",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-09-02T13:56:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-11-20T09:48:31Z",
       "firstReviewAt": null,
-      "mergedAt": "2026-09-07T16:58:00.000Z",
+      "mergedAt": "2026-11-20T09:52:09Z",
       "reviewerIds": [],
-      "additions": 487,
-      "deletions": 251,
+      "additions": 58628,
+      "deletions": 762,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2719",
+      "number": 2719,
+      "title": "feat(org-hierarchy): add placement, delegation, property ownership an…",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2719",
+      "repo": "connexus-web-api",
+      "authorId": "cx-rakhesh-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-19T08:41:14Z",
+      "firstReviewAt": "2026-11-19T08:49:51Z",
+      "mergedAt": "2026-11-19T17:58:12Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 11257,
+      "deletions": 648,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2718",
+      "number": 2718,
+      "title": "feat(client_property_resolver_with_redis):added_resolver_redis_cache_…",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2718",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T21:42:01Z",
+      "firstReviewAt": "2026-11-18T21:46:35Z",
+      "mergedAt": "2026-11-19T08:50:55Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 15349,
+      "deletions": 133,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2712",
+      "number": 2712,
+      "title": "fix(CX-4182): apply contract date range filters",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2712",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T08:03:23Z",
+      "firstReviewAt": "2026-11-18T08:07:24Z",
+      "mergedAt": "2026-11-19T05:38:38Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 112,
+      "deletions": 25,
       "attribution": "human_only",
       "jiraKeys": [
-        "CX-108"
+        "CX-4182"
+      ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2717",
+      "number": 2717,
+      "title": "feat(org-hierarchy): add position and reporting mutations",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2717",
+      "repo": "connexus-web-api",
+      "authorId": "cx-rakhesh-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T12:31:35Z",
+      "firstReviewAt": "2026-11-18T12:39:09Z",
+      "mergedAt": "2026-11-19T05:10:10Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 6805,
+      "deletions": 500,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2716",
+      "number": 2716,
+      "title": "feat(org-hierarchy): add read APIs and candidate queries",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2716",
+      "repo": "connexus-web-api",
+      "authorId": "cx-rakhesh-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T10:51:31Z",
+      "firstReviewAt": "2026-11-18T11:01:59Z",
+      "mergedAt": "2026-11-18T11:57:41Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 5618,
+      "deletions": 7,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2715",
+      "number": 2715,
+      "title": "Merge pull request #2711 from Connexus-inc/test",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2715",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T10:47:13Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-18T11:44:34Z",
+      "reviewerIds": [],
+      "additions": 312,
+      "deletions": 15,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2713",
+      "number": 2713,
+      "title": "feat(org-hierarchy): add foundation models permissions and shared loc…",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2713",
+      "repo": "connexus-web-api",
+      "authorId": "cx-rakhesh-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T08:07:48Z",
+      "firstReviewAt": "2026-11-18T08:14:45Z",
+      "mergedAt": "2026-11-18T10:20:54Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 1677,
+      "deletions": 50,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2714",
+      "number": 2714,
+      "title": "fix(CX-4182): apply contract date range filters (test hotfix)",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2714",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T09:32:22Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-18T09:57:21Z",
+      "reviewerIds": [],
+      "additions": 112,
+      "deletions": 25,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4182"
       ],
       "unreviewed": true
     },
     {
-      "id": "pr-connexus-460",
-      "number": 460,
-      "title": "upgrade prisma client",
-      "url": "https://github.com/neoito/connexus-platform/pull/460",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
+      "id": "pr-connexus-connexus-web-api-2711",
+      "number": 2711,
+      "title": "Merge pull request #2709 from Connexus-inc/fix/cx-4180-property-csv-preferred-vendors-column-test",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2711",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-28T12:09:00.000Z",
-      "firstReviewAt": "2026-08-30T05:22:19.372Z",
-      "mergedAt": "2026-08-31T13:40:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-priya"
-      ],
-      "additions": 275,
-      "deletions": 9,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-109",
-        "CX-110"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-461",
-      "number": 461,
-      "title": "wire observability alerts",
-      "url": "https://github.com/neoito/connexus-platform/pull/461",
-      "repo": "connexus-platform",
-      "authorId": "cx-jordan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-09-03T15:09:00.000Z",
-      "firstReviewAt": "2026-09-05T00:44:39.132Z",
-      "mergedAt": "2026-09-07T14:44:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 213,
-      "deletions": 58,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-111"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-464",
-      "number": 464,
-      "title": "upgrade prisma client",
-      "url": "https://github.com/neoito/connexus-platform/pull/464",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-31T15:12:00.000Z",
-      "firstReviewAt": "2026-09-01T06:03:02.215Z",
-      "mergedAt": "2026-09-01T12:43:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-samira"
-      ],
-      "additions": 225,
-      "deletions": 100,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-112",
-        "CX-113"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-466",
-      "number": 466,
-      "title": "support dark mode tokens",
-      "url": "https://github.com/neoito/connexus-platform/pull/466",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-27T11:34:00.000Z",
-      "firstReviewAt": "2026-08-28T04:10:09.332Z",
-      "mergedAt": "2026-08-29T15:49:00.000Z",
-      "reviewerIds": [
-        "cx-samira",
-        "cx-alex"
-      ],
-      "additions": 283,
-      "deletions": 37,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-114"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-467",
-      "number": 467,
-      "title": "tighten CORS allowlist",
-      "url": "https://github.com/neoito/connexus-platform/pull/467",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "openedAt": "2026-08-30T11:57:00.000Z",
-      "firstReviewAt": "2026-09-02T05:53:52.853Z",
-      "mergedAt": "2026-09-03T11:02:00.000Z",
-      "reviewerIds": [
-        "cx-jordan"
-      ],
-      "additions": 103,
-      "deletions": 16,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-115"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-469",
-      "number": 469,
-      "title": "reduce flaky e2e waits",
-      "url": "https://github.com/neoito/connexus-platform/pull/469",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-15T09:49:00.000Z",
-      "firstReviewAt": "2026-08-18T08:48:45.770Z",
-      "mergedAt": "2026-08-18T14:04:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 331,
-      "deletions": 186,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-116"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-471",
-      "number": 471,
-      "title": "fix mobile deep link",
-      "url": "https://github.com/neoito/connexus-platform/pull/471",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-17T11:06:00.000Z",
-      "firstReviewAt": "2026-08-18T10:25:00.000Z",
-      "mergedAt": "2026-08-18T11:25:00.000Z",
-      "reviewerIds": [
-        "cx-alex"
-      ],
-      "additions": 92,
-      "deletions": 31,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-117"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-473",
-      "number": 473,
-      "title": "harden rate limiter",
-      "url": "https://github.com/neoito/connexus-platform/pull/473",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-15T15:24:00.000Z",
-      "firstReviewAt": "2026-08-15T16:24:00.000Z",
-      "mergedAt": "2026-08-15T13:07:00.000Z",
-      "reviewerIds": [
-        "cx-jordan"
-      ],
-      "additions": 260,
-      "deletions": 83,
-      "attribution": "ai_generated",
-      "jiraKeys": [
-        "CX-118",
-        "CX-119"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-475",
-      "number": 475,
-      "title": "split large dashboard query",
-      "url": "https://github.com/neoito/connexus-platform/pull/475",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-21T10:50:00.000Z",
-      "firstReviewAt": "2026-08-23T21:40:06.585Z",
-      "mergedAt": "2026-08-24T12:01:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 334,
-      "deletions": 164,
-      "attribution": "ai_generated",
-      "jiraKeys": [
-        "CX-120"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-477",
-      "number": 477,
-      "title": "improve checkout validation",
-      "url": "https://github.com/neoito/connexus-platform/pull/477",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-21T13:48:00.000Z",
-      "firstReviewAt": "2026-08-23T08:52:04.860Z",
-      "mergedAt": "2026-08-23T10:24:00.000Z",
-      "reviewerIds": [
-        "cx-priya",
-        "cx-samira"
-      ],
-      "additions": 290,
-      "deletions": 40,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-121"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-480",
-      "number": 480,
-      "title": "improve checkout validation",
-      "url": "https://github.com/neoito/connexus-platform/pull/480",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-14T14:11:00.000Z",
-      "firstReviewAt": "2026-08-16T03:47:32.098Z",
-      "mergedAt": "2026-08-17T10:06:00.000Z",
-      "reviewerIds": [
-        "cx-priya",
-        "cx-samira"
-      ],
-      "additions": 453,
-      "deletions": 92,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-122"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-481",
-      "number": 481,
-      "title": "auth session refresh",
-      "url": "https://github.com/neoito/connexus-platform/pull/481",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-20T13:38:00.000Z",
-      "firstReviewAt": "2026-08-21T13:19:57.611Z",
-      "mergedAt": "2026-08-23T15:43:00.000Z",
-      "reviewerIds": [
-        "cx-samira"
-      ],
-      "additions": 406,
-      "deletions": 233,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-123"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-482",
-      "number": 482,
-      "title": "support dark mode tokens",
-      "url": "https://github.com/neoito/connexus-platform/pull/482",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-16T10:50:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T07:48:57Z",
       "firstReviewAt": null,
-      "mergedAt": "2026-08-20T17:10:00.000Z",
+      "mergedAt": "2026-11-18T07:49:06Z",
       "reviewerIds": [],
-      "additions": 315,
-      "deletions": 90,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-124"
-      ],
-      "unreviewed": true
-    },
-    {
-      "id": "pr-connexus-485",
-      "number": 485,
-      "title": "support dark mode tokens",
-      "url": "https://github.com/neoito/connexus-platform/pull/485",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-19T09:49:00.000Z",
-      "firstReviewAt": "2026-08-19T13:14:39.813Z",
-      "mergedAt": "2026-08-21T11:33:00.000Z",
-      "reviewerIds": [
-        "cx-priya"
-      ],
-      "additions": 36,
+      "additions": 312,
       "deletions": 15,
       "attribution": "human_only",
       "jiraKeys": [
-        "CX-125",
-        "CX-126"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-486",
-      "number": 486,
-      "title": "wire observability alerts",
-      "url": "https://github.com/neoito/connexus-platform/pull/486",
-      "repo": "connexus-platform",
-      "authorId": "cx-samira",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-17T11:18:00.000Z",
-      "firstReviewAt": "2026-08-19T12:17:17.042Z",
-      "mergedAt": "2026-08-22T16:16:00.000Z",
-      "reviewerIds": [
-        "cx-priya"
-      ],
-      "additions": 363,
-      "deletions": 141,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-127"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-489",
-      "number": 489,
-      "title": "split large dashboard query",
-      "url": "https://github.com/neoito/connexus-platform/pull/489",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "openedAt": "2026-08-14T14:11:00.000Z",
-      "firstReviewAt": "2026-08-15T13:00:44.054Z",
-      "mergedAt": "2026-08-18T13:56:00.000Z",
-      "reviewerIds": [
-        "cx-priya"
-      ],
-      "additions": 408,
-      "deletions": 153,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-128"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-492",
-      "number": 492,
-      "title": "align sprint filter chrome",
-      "url": "https://github.com/neoito/connexus-platform/pull/492",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-03T11:33:00.000Z",
-      "firstReviewAt": null,
-      "mergedAt": "2026-08-06T12:14:00.000Z",
-      "reviewerIds": [],
-      "additions": 436,
-      "deletions": 92,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-129"
+        "CX-4180"
       ],
       "unreviewed": true
     },
     {
-      "id": "pr-connexus-494",
-      "number": 494,
-      "title": "cache inventory lookups",
-      "url": "https://github.com/neoito/connexus-platform/pull/494",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
+      "id": "pr-connexus-connexus-web-api-2709",
+      "number": 2709,
+      "title": "fix(CX-4180): accept Use Preferred Vendors Only column in property CSV upload (test hotfix)",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2709",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-07-30T12:47:00.000Z",
-      "firstReviewAt": "2026-07-31T02:26:53.105Z",
-      "mergedAt": "2026-08-01T13:41:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-samira"
-      ],
-      "additions": 213,
-      "deletions": 27,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-130"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-496",
-      "number": 496,
-      "title": "cache inventory lookups",
-      "url": "https://github.com/neoito/connexus-platform/pull/496",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-06T14:17:00.000Z",
-      "firstReviewAt": "2026-08-07T10:05:00.000Z",
-      "mergedAt": "2026-08-07T11:05:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-jordan"
-      ],
-      "additions": 354,
-      "deletions": 19,
+      "sprintId": "40",
+      "openedAt": "2026-11-17T05:39:03Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-17T07:10:45Z",
+      "reviewerIds": [],
+      "additions": 285,
+      "deletions": 11,
       "attribution": "human_only",
       "jiraKeys": [
-        "CX-131"
+        "CX-4180"
       ],
-      "unreviewed": false
+      "unreviewed": true
     },
     {
-      "id": "pr-connexus-499",
-      "number": 499,
-      "title": "add sprint burndown API",
-      "url": "https://github.com/neoito/connexus-platform/pull/499",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
+      "id": "pr-connexus-connexus-web-api-2708",
+      "number": 2708,
+      "title": "fix(CX-4180): accept Use Preferred Vendors Only column in property CSV upload",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2708",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-02T10:37:00.000Z",
-      "firstReviewAt": "2026-08-04T15:40:00.000Z",
-      "mergedAt": "2026-08-04T16:40:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-11-17T05:08:26Z",
+      "firstReviewAt": "2026-11-17T05:10:00Z",
+      "mergedAt": "2026-11-17T05:32:17Z",
       "reviewerIds": [
-        "cx-morgan"
+        "cx-cursor-bot-"
       ],
-      "additions": 311,
-      "deletions": 93,
-      "attribution": "ai_assisted",
+      "additions": 285,
+      "deletions": 11,
+      "attribution": "human_only",
       "jiraKeys": [
-        "CX-132"
+        "CX-4180"
       ],
       "unreviewed": false
     },
     {
-      "id": "pr-connexus-500",
-      "number": 500,
-      "title": "auth session refresh",
-      "url": "https://github.com/neoito/connexus-platform/pull/500",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
+      "id": "pr-connexus-connexus-web-api-2707",
+      "number": 2707,
+      "title": "feat(property_dashboaord):reporting_level_structure",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2707",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-03T15:17:00.000Z",
-      "firstReviewAt": "2026-08-05T23:32:32.671Z",
-      "mergedAt": "2026-08-06T16:34:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-11-16T12:55:29Z",
+      "firstReviewAt": "2026-11-16T13:02:04Z",
+      "mergedAt": "2026-11-16T17:03:10Z",
       "reviewerIds": [
-        "cx-samira"
+        "cx-cursor-bot-"
       ],
-      "additions": 151,
-      "deletions": 86,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-133"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-502",
-      "number": 502,
-      "title": "add empty-state illustration",
-      "url": "https://github.com/neoito/connexus-platform/pull/502",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-03T14:22:00.000Z",
-      "firstReviewAt": "2026-08-05T04:38:28.836Z",
-      "mergedAt": "2026-08-05T14:00:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 157,
-      "deletions": 62,
+      "additions": 8823,
+      "deletions": 170,
       "attribution": "ai_generated",
-      "jiraKeys": [
-        "CX-134",
-        "CX-135"
-      ],
+      "jiraKeys": [],
       "unreviewed": false
     },
     {
-      "id": "pr-connexus-505",
-      "number": 505,
-      "title": "cleanup dead feature flags",
-      "url": "https://github.com/neoito/connexus-platform/pull/505",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
+      "id": "pr-connexus-connexus-web-api-2706",
+      "number": 2706,
+      "title": "Ajay/fix/generic",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2706",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-01T10:26:00.000Z",
-      "firstReviewAt": "2026-08-01T16:46:00.000Z",
-      "mergedAt": "2026-08-01T17:46:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-11-12T07:51:58Z",
+      "firstReviewAt": "2026-11-12T07:54:57Z",
+      "mergedAt": "2026-11-12T09:53:25Z",
       "reviewerIds": [
-        "cx-morgan",
-        "cx-alex"
+        "cx-cursor-bot-"
       ],
-      "additions": 268,
-      "deletions": 29,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-136"
-      ],
+      "additions": 199,
+      "deletions": 2,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
       "unreviewed": false
     },
     {
-      "id": "pr-connexus-508",
-      "number": 508,
-      "title": "add sprint burndown API",
-      "url": "https://github.com/neoito/connexus-platform/pull/508",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
+      "id": "pr-connexus-connexus-web-api-2701",
+      "number": 2701,
+      "title": "Ajay/fix/replace",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2701",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-06T13:17:00.000Z",
-      "firstReviewAt": "2026-08-09T08:13:30.572Z",
-      "mergedAt": "2026-08-11T14:04:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T08:46:24Z",
+      "firstReviewAt": "2026-11-10T08:49:26Z",
+      "mergedAt": "2026-11-12T09:50:47Z",
       "reviewerIds": [
-        "cx-jordan"
-      ],
-      "additions": 131,
-      "deletions": 60,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-137",
-        "CX-138"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-509",
-      "number": 509,
-      "title": "fix payment webhook retry",
-      "url": "https://github.com/neoito/connexus-platform/pull/509",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-08-07T09:34:00.000Z",
-      "firstReviewAt": "2026-08-08T04:43:26.788Z",
-      "mergedAt": "2026-08-08T15:45:00.000Z",
-      "reviewerIds": [
-        "cx-samira"
-      ],
-      "additions": 326,
-      "deletions": 171,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-139",
-        "CX-140"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-512",
-      "number": 512,
-      "title": "document release checklist",
-      "url": "https://github.com/neoito/connexus-platform/pull/512",
-      "repo": "connexus-platform",
-      "authorId": "cx-samira",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "openedAt": "2026-07-30T11:15:00.000Z",
-      "firstReviewAt": "2026-07-31T11:18:00.000Z",
-      "mergedAt": "2026-07-31T12:18:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 165,
-      "deletions": 86,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-141"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-513",
-      "number": 513,
-      "title": "align sprint filter chrome",
-      "url": "https://github.com/neoito/connexus-platform/pull/513",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-17T11:49:00.000Z",
-      "firstReviewAt": "2026-07-17T12:49:00.000Z",
-      "mergedAt": "2026-07-17T12:54:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 263,
-      "deletions": 111,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-142"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-514",
-      "number": 514,
-      "title": "batch Jira sync deltas",
-      "url": "https://github.com/neoito/connexus-platform/pull/514",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-20T14:55:00.000Z",
-      "firstReviewAt": "2026-07-22T06:49:19.359Z",
-      "mergedAt": "2026-07-24T11:45:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 224,
-      "deletions": 29,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-143"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-517",
-      "number": 517,
-      "title": "cleanup dead feature flags",
-      "url": "https://github.com/neoito/connexus-platform/pull/517",
-      "repo": "connexus-platform",
-      "authorId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-17T09:06:00.000Z",
-      "firstReviewAt": "2026-07-18T01:50:19.975Z",
-      "mergedAt": "2026-07-22T14:26:00.000Z",
-      "reviewerIds": [
-        "cx-jordan",
-        "cx-alex"
-      ],
-      "additions": 162,
-      "deletions": 37,
-      "attribution": "ai_assisted",
-      "jiraKeys": [
-        "CX-144",
-        "CX-145"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-519",
-      "number": 519,
-      "title": "tighten CORS allowlist",
-      "url": "https://github.com/neoito/connexus-platform/pull/519",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-23T11:27:00.000Z",
-      "firstReviewAt": "2026-07-23T15:26:00.000Z",
-      "mergedAt": "2026-07-23T16:26:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
-      ],
-      "additions": 116,
-      "deletions": 33,
-      "attribution": "human_only",
-      "jiraKeys": [
-        "CX-146"
-      ],
-      "unreviewed": false
-    },
-    {
-      "id": "pr-connexus-520",
-      "number": 520,
-      "title": "migrate feature flags",
-      "url": "https://github.com/neoito/connexus-platform/pull/520",
-      "repo": "connexus-platform",
-      "authorId": "cx-priya",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-22T14:50:00.000Z",
-      "firstReviewAt": "2026-07-23T16:24:32.315Z",
-      "mergedAt": "2026-07-24T10:12:00.000Z",
-      "reviewerIds": [
-        "cx-morgan"
+        "cx-cursor-bot-"
       ],
       "additions": 176,
-      "deletions": 47,
+      "deletions": 2,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2705",
+      "number": 2705,
+      "title": "fix:generic",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2705",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-12T07:51:05Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-12T07:51:56Z",
+      "reviewerIds": [],
+      "additions": 27,
+      "deletions": 4,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2704",
+      "number": 2704,
+      "title": "Add prisma path to workflow triggers",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2704",
+      "repo": "connexus-web-api",
+      "authorId": "cx-rjvysakh",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T12:58:35Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T12:59:45Z",
+      "reviewerIds": [],
+      "additions": 1,
+      "deletions": 0,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2703",
+      "number": 2703,
+      "title": "Stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2703",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T11:10:08Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T11:10:21Z",
+      "reviewerIds": [],
+      "additions": 3682,
+      "deletions": 260,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2702",
+      "number": 2702,
+      "title": "Test",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2702",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T11:08:09Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T11:09:30Z",
+      "reviewerIds": [],
+      "additions": 3682,
+      "deletions": 260,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2700",
+      "number": 2700,
+      "title": "fix: replace hard hint",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2700",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T08:19:09Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T08:45:13Z",
+      "reviewerIds": [],
+      "additions": 176,
+      "deletions": 2,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2698",
+      "number": 2698,
+      "title": "Feat/cx 4159 reporting level structure",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2698",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T21:43:11Z",
+      "firstReviewAt": "2026-11-09T21:51:03Z",
+      "mergedAt": "2026-11-10T05:46:28Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 9494,
+      "deletions": 10,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2699",
+      "number": 2699,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2699",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T04:55:35Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T04:55:47Z",
+      "reviewerIds": [],
+      "additions": 3492,
+      "deletions": 244,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2691",
+      "number": 2691,
+      "title": "Feat/metabase contracts dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2691",
+      "repo": "connexus-web-api",
+      "authorId": "cx-coryconnexus",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-06T11:28:49Z",
+      "firstReviewAt": "2026-11-06T11:34:47Z",
+      "mergedAt": "2026-11-10T04:54:35Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 3492,
+      "deletions": 244,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2697",
+      "number": 2697,
+      "title": "Merge pull request #2696 from Connexus-inc/ajay/fix/hard-override",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2697",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T12:53:43Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-09T12:54:06Z",
+      "reviewerIds": [],
+      "additions": 14,
+      "deletions": 14,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2696",
+      "number": 2696,
+      "title": "fix: prompt correction hard",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2696",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T12:50:13Z",
+      "firstReviewAt": "2026-11-09T12:51:58Z",
+      "mergedAt": "2026-11-09T12:52:57Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 14,
+      "deletions": 14,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2695",
+      "number": 2695,
+      "title": "Stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2695",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T10:48:31Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-09T10:50:28Z",
+      "reviewerIds": [],
+      "additions": 15834,
+      "deletions": 1427,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2694",
+      "number": 2694,
+      "title": "Test",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2694",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T08:42:24Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-09T08:46:39Z",
+      "reviewerIds": [],
+      "additions": 15834,
+      "deletions": 1427,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2693",
+      "number": 2693,
+      "title": "Merge pull request #2692 from Connexus-inc/ajay/fix/propmt",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2693",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T06:25:30Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-09T06:25:38Z",
+      "reviewerIds": [],
+      "additions": 3,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2692",
+      "number": 2692,
+      "title": "fix: prompt correction",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2692",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T06:22:14Z",
+      "firstReviewAt": "2026-11-09T06:23:30Z",
+      "mergedAt": "2026-11-09T06:25:00Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 3,
+      "deletions": 1,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2690",
+      "number": 2690,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2690",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-06T08:21:39Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-06T08:22:59Z",
+      "reviewerIds": [],
+      "additions": 6222,
+      "deletions": 1220,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2683",
+      "number": 2683,
+      "title": "feat(CX-3873): recalculate cost per unit when units change",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2683",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-03T17:26:49Z",
+      "firstReviewAt": "2026-11-03T17:31:08Z",
+      "mergedAt": "2026-11-06T06:59:53Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 6222,
+      "deletions": 1220,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-3873"
+      ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2689",
+      "number": 2689,
+      "title": "Hotfix/athuln/yarn.lock redis",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2689",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-06T06:23:54Z",
+      "firstReviewAt": "2026-11-06T06:26:37Z",
+      "mergedAt": "2026-11-06T06:24:48Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 75,
+      "deletions": 0,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2688",
+      "number": 2688,
+      "title": "fix(deps): update yarn lockfile for Redis",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2688",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-06T06:22:13Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-06T06:23:06Z",
+      "reviewerIds": [],
+      "additions": 75,
+      "deletions": 0,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2686",
+      "number": 2686,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2686",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T09:08:46Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-05T09:15:48Z",
+      "reviewerIds": [],
+      "additions": 9527,
+      "deletions": 156,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2685",
+      "number": 2685,
+      "title": "Ajay/fix/export",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2685",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-04T09:51:05Z",
+      "firstReviewAt": "2026-11-04T09:59:16Z",
+      "mergedAt": "2026-11-04T16:23:39Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 615,
+      "deletions": 24,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2684",
+      "number": 2684,
+      "title": "Feat/cx 4154 operational db app boilerplate",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2684",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-04T09:22:49Z",
+      "firstReviewAt": "2026-11-04T09:29:35Z",
+      "mergedAt": "2026-11-04T10:33:07Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 8912,
+      "deletions": 132,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2682",
+      "number": 2682,
+      "title": "Stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2682",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T10:58:42Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-02T11:35:58Z",
+      "reviewerIds": [],
+      "additions": 9656,
+      "deletions": 332,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2681",
+      "number": 2681,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2681",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T10:17:12Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-02T10:17:22Z",
+      "reviewerIds": [],
+      "additions": 7,
+      "deletions": 50,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2680",
+      "number": 2680,
+      "title": "fix: propmt update 1",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2680",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T08:11:33Z",
+      "firstReviewAt": "2026-11-02T08:13:30Z",
+      "mergedAt": "2026-11-02T10:12:09Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 7,
+      "deletions": 50,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2679",
+      "number": 2679,
+      "title": "hotfix: use Connexus display name in SES From address",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2679",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T05:50:57Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-02T06:58:13Z",
+      "reviewerIds": [],
+      "additions": 63,
+      "deletions": 7,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2676",
+      "number": 2676,
+      "title": "Test",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2676",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T07:46:37Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T11:44:27Z",
+      "reviewerIds": [],
+      "additions": 9582,
+      "deletions": 323,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2677",
+      "number": 2677,
+      "title": "fix: connexus email title",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2677",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T10:02:19Z",
+      "firstReviewAt": "2026-10-30T10:03:46Z",
+      "mergedAt": "2026-10-30T10:10:52Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 16,
+      "deletions": 8,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2655",
+      "number": 2655,
+      "title": "Metabase production new",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2655",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-19T14:21:09Z",
+      "firstReviewAt": "2026-10-19T14:27:59Z",
+      "mergedAt": "2026-10-30T07:09:11Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 0,
+      "deletions": 0,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2592",
+      "number": 2592,
+      "title": "Ajay/hotfix/vendor email",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2592",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-05T08:26:38Z",
+      "firstReviewAt": "2026-10-05T08:33:03Z",
+      "mergedAt": "2026-10-30T07:09:10Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 0,
+      "deletions": 0,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2675",
+      "number": 2675,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2675",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T06:07:25Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T06:07:33Z",
+      "reviewerIds": [],
+      "additions": 1,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2674",
+      "number": 2674,
+      "title": "fix: change user invite email sync",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2674",
+      "repo": "connexus-web-api",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T06:06:28Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T06:07:04Z",
+      "reviewerIds": [],
+      "additions": 1,
+      "deletions": 1,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2673",
+      "number": 2673,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2673",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T05:59:34Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T05:59:42Z",
+      "reviewerIds": [],
+      "additions": 10,
+      "deletions": 2,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2672",
+      "number": 2672,
+      "title": "feat(rfp_export):fix_dockerfile",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2672",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T05:57:34Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T05:58:42Z",
+      "reviewerIds": [],
+      "additions": 10,
+      "deletions": 2,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2670",
+      "number": 2670,
+      "title": "Merge pull request #2668 from Connexus-inc/feat/CX-4132-rfp-export-update",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2670",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T00:18:59Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T00:19:13Z",
+      "reviewerIds": [],
+      "additions": 3667,
+      "deletions": 28,
       "attribution": "human_only",
       "jiraKeys": [
-        "CX-147"
+        "CX-4132"
       ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2668",
+      "number": 2668,
+      "title": "feat(rfp_export):export_fixes",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2668",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T11:21:54Z",
+      "firstReviewAt": "2026-10-29T11:25:40Z",
+      "mergedAt": "2026-10-30T00:16:12Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 3667,
+      "deletions": 28,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
       "unreviewed": false
     },
     {
-      "id": "pr-connexus-521",
-      "number": 521,
-      "title": "improve checkout validation",
-      "url": "https://github.com/neoito/connexus-platform/pull/521",
-      "repo": "connexus-platform",
-      "authorId": "cx-samira",
+      "id": "pr-connexus-connexus-web-api-2669",
+      "number": 2669,
+      "title": "Merge pull request #2667 from Connexus-inc/fix/cx-4148-client-export-unit-numbers",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2669",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
       "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-16T13:10:00.000Z",
-      "firstReviewAt": "2026-07-18T05:30:07.202Z",
-      "mergedAt": "2026-07-18T10:01:00.000Z",
-      "reviewerIds": [
-        "cx-morgan",
-        "cx-alex"
-      ],
-      "additions": 324,
-      "deletions": 158,
-      "attribution": "ai_assisted",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T11:36:22Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-29T11:36:34Z",
+      "reviewerIds": [],
+      "additions": 21,
+      "deletions": 5,
+      "attribution": "human_only",
       "jiraKeys": [
-        "CX-148"
+        "CX-4148"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2667",
+      "number": 2667,
+      "title": "fix(properties): export client unit counts as numbers",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2667",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T10:31:55Z",
+      "firstReviewAt": "2026-10-29T10:33:09Z",
+      "mergedAt": "2026-10-29T11:34:41Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 21,
+      "deletions": 5,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2666",
+      "number": 2666,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2666",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T14:03:12Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T14:03:23Z",
+      "reviewerIds": [],
+      "additions": 93,
+      "deletions": 2,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2665",
+      "number": 2665,
+      "title": "feat(properties): filter property units with comparison operators",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2665",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T11:23:05Z",
+      "firstReviewAt": "2026-10-28T11:25:08Z",
+      "mergedAt": "2026-10-28T14:02:34Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 93,
+      "deletions": 2,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2664",
+      "number": 2664,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2664",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-27T21:48:51Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-27T21:49:05Z",
+      "reviewerIds": [],
+      "additions": 482,
+      "deletions": 54,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2662",
+      "number": 2662,
+      "title": "CX-4100: unify Property Units filters and exports",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2662",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-27T08:58:17Z",
+      "firstReviewAt": "2026-10-27T09:02:08Z",
+      "mergedAt": "2026-10-27T11:48:17Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 482,
+      "deletions": 54,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-4100"
       ],
       "unreviewed": false
     },
     {
-      "id": "pr-connexus-522",
-      "number": 522,
-      "title": "migrate feature flags",
-      "url": "https://github.com/neoito/connexus-platform/pull/522",
-      "repo": "connexus-platform",
-      "authorId": "cx-jordan",
+      "id": "pr-connexus-connexus-web-api-2663",
+      "number": 2663,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2663",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
       "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-19T13:25:00.000Z",
-      "firstReviewAt": "2026-07-20T10:18:00.000Z",
-      "mergedAt": "2026-07-20T11:18:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-10-27T09:53:06Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-27T09:56:49Z",
+      "reviewerIds": [],
+      "additions": 2618,
+      "deletions": 249,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2661",
+      "number": 2661,
+      "title": "feat(rfp_export):allow_export_for__10k_rows",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2661",
+      "repo": "connexus-web-api",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-26T11:13:26Z",
+      "firstReviewAt": "2026-10-26T11:17:25Z",
+      "mergedAt": "2026-10-27T09:51:29Z",
       "reviewerIds": [
-        "cx-morgan"
+        "cx-cursor-bot-"
       ],
-      "additions": 371,
+      "additions": 2618,
+      "deletions": 249,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2660",
+      "number": 2660,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2660",
+      "repo": "connexus-web-api",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-22T12:11:17Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-22T12:11:27Z",
+      "reviewerIds": [],
+      "additions": 148,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-api-2659",
+      "number": 2659,
+      "title": "feat(properties): cx-4121 filter and export property units and doors",
+      "url": "https://github.com/Connexus-inc/connexus-web-api/pull/2659",
+      "repo": "connexus-web-api",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-21T08:33:09Z",
+      "firstReviewAt": "2026-10-21T08:35:03Z",
+      "mergedAt": "2026-10-22T12:10:43Z",
+      "reviewerIds": [
+        "cx-cursor-bot-"
+      ],
+      "additions": 151,
+      "deletions": 2,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4121"
+      ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2788",
+      "number": 2788,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2788",
+      "repo": "connexus-web-client",
+      "authorId": "cx-varunw92",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-20T11:15:41Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-20T11:15:54Z",
+      "reviewerIds": [],
+      "additions": 85,
+      "deletions": 29,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2785",
+      "number": 2785,
+      "title": "show loaded and matching counts in the person properties header",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2785",
+      "repo": "connexus-web-client",
+      "authorId": "cx-rameshpr-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-20T08:26:34Z",
+      "firstReviewAt": "2026-11-20T08:27:17Z",
+      "mergedAt": "2026-11-20T11:15:24Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 85,
+      "deletions": 29,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2787",
+      "number": 2787,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2787",
+      "repo": "connexus-web-client",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-20T09:45:48Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-20T09:52:56Z",
+      "reviewerIds": [],
+      "additions": 29620,
+      "deletions": 123,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2783",
+      "number": 2783,
+      "title": "feat(org-hierarchy): add Org Hierarchy tab with Positions, people and property management",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2783",
+      "repo": "connexus-web-client",
+      "authorId": "cx-rameshpr-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-19T09:14:13Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-20T07:28:39Z",
+      "reviewerIds": [],
+      "additions": 29596,
+      "deletions": 104,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2781",
+      "number": 2781,
+      "title": "fix(CX-4182): include date range in contract export (gen2-test)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2781",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-19T07:44:23Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-19T07:48:39Z",
+      "reviewerIds": [],
+      "additions": 40,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4182"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2782",
+      "number": 2782,
+      "title": "fix(CX-4183): prevent contract header truncation (gen2-test)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2782",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-19T07:44:28Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-19T07:48:28Z",
+      "reviewerIds": [],
+      "additions": 9,
+      "deletions": 9,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4183"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2768",
+      "number": 2768,
+      "title": "fix(CX-4183): prevent contract header truncation",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2768",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T09:04:07Z",
+      "firstReviewAt": "2026-11-18T09:04:50Z",
+      "mergedAt": "2026-11-19T05:39:03Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 9,
+      "deletions": 9,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-4183"
+      ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2767",
+      "number": 2767,
+      "title": "fix(CX-4182): include date range in contract export",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2767",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T08:03:23Z",
+      "firstReviewAt": "2026-11-18T08:04:04Z",
+      "mergedAt": "2026-11-19T05:38:13Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 40,
+      "deletions": 1,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-4182"
+      ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2771",
+      "number": 2771,
+      "title": "Merge pull request #2766 from Connexus-inc/gen2-test",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2771",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T10:48:03Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-18T11:44:56Z",
+      "reviewerIds": [],
+      "additions": 164,
+      "deletions": 35,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2770",
+      "number": 2770,
+      "title": "fix(CX-4183): prevent contract header truncation (test hotfix)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2770",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T09:32:25Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-18T09:56:16Z",
+      "reviewerIds": [],
+      "additions": 9,
+      "deletions": 9,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4183"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2769",
+      "number": 2769,
+      "title": "fix(CX-4182): include date range in contract export (test hotfix)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2769",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T09:32:22Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-18T09:56:00Z",
+      "reviewerIds": [],
+      "additions": 40,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4182"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2766",
+      "number": 2766,
+      "title": "Merge pull request #2765 from Connexus-inc/feat/cc4x18-vendor-address-tooltip-test",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2766",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-18T07:47:52Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-18T07:48:02Z",
+      "reviewerIds": [],
+      "additions": 164,
+      "deletions": 35,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2765",
+      "number": 2765,
+      "title": "feat(cc4x18): show full vendor address in a tooltip on hover (test)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2765",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-17T12:18:38Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-17T12:51:34Z",
+      "reviewerIds": [],
+      "additions": 60,
       "deletions": 12,
       "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2764",
+      "number": 2764,
+      "title": "feat(cc4x18): show full vendor address in a tooltip on hover",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2764",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-17T12:12:26Z",
+      "firstReviewAt": "2026-11-17T12:13:08Z",
+      "mergedAt": "2026-11-17T12:49:04Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 60,
+      "deletions": 12,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2763",
+      "number": 2763,
+      "title": "fix: auto review task branch updated",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2763",
+      "repo": "connexus-web-client",
+      "authorId": "cx-varunw92",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-17T07:32:43Z",
+      "firstReviewAt": "2026-11-17T07:33:24Z",
+      "mergedAt": "2026-11-17T07:32:56Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2761",
+      "number": 2761,
+      "title": "feat(cc4x18): show vendor address in contract pending review (test)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2761",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-17T05:38:13Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-17T07:10:36Z",
+      "reviewerIds": [],
+      "additions": 99,
+      "deletions": 31,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2760",
+      "number": 2760,
+      "title": "feat(cc4x18): show vendor address in contract pending review",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2760",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-17T05:01:44Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-17T05:35:04Z",
+      "reviewerIds": [],
+      "additions": 99,
+      "deletions": 31,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2758",
+      "number": 2758,
+      "title": "fix(CX-2254): rename property vendor toggle label to Use Preferred Vendors Only (test)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2758",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-16T05:19:48Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-16T05:31:15Z",
+      "reviewerIds": [],
+      "additions": 1,
+      "deletions": 1,
+      "attribution": "human_only",
       "jiraKeys": [
-        "CX-149"
+        "CX-2254"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2759",
+      "number": 2759,
+      "title": "feat(CX-3820): update optimized favicon (test)",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2759",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-16T05:27:23Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-16T05:31:04Z",
+      "reviewerIds": [],
+      "additions": 14,
+      "deletions": 1,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-3820"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2757",
+      "number": 2757,
+      "title": "fix(CX-2254): rename property vendor toggle label to Use Preferred Vendors Only",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2757",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-13T08:54:12Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-13T09:18:15Z",
+      "reviewerIds": [],
+      "additions": 1,
+      "deletions": 1,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-2254"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2756",
+      "number": 2756,
+      "title": "feat(CX-3820): update optimized favicon",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2756",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-13T05:03:48Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-13T09:18:01Z",
+      "reviewerIds": [],
+      "additions": 14,
+      "deletions": 1,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-3820"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2755",
+      "number": 2755,
+      "title": "Gen2 stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2755",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T11:10:57Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T11:11:12Z",
+      "reviewerIds": [],
+      "additions": 3696,
+      "deletions": 323,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2754",
+      "number": 2754,
+      "title": "Gen2 test",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2754",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T11:09:04Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T11:09:21Z",
+      "reviewerIds": [],
+      "additions": 3696,
+      "deletions": 323,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2753",
+      "number": 2753,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2753",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-10T04:56:51Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T04:57:06Z",
+      "reviewerIds": [],
+      "additions": 3696,
+      "deletions": 323,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2749",
+      "number": 2749,
+      "title": "Feat/metabase contracts dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2749",
+      "repo": "connexus-web-client",
+      "authorId": "cx-coryconnexus",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-06T11:19:21Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T04:53:52Z",
+      "reviewerIds": [],
+      "additions": 3690,
+      "deletions": 313,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2751",
+      "number": 2751,
+      "title": "fix: back navigation fix after property creation",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2751",
+      "repo": "connexus-web-client",
+      "authorId": "cx-rameshpr-neoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T10:41:34Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-10T04:53:12Z",
+      "reviewerIds": [],
+      "additions": 6,
+      "deletions": 10,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2752",
+      "number": 2752,
+      "title": "Gen2 stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2752",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T10:49:36Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-09T10:50:11Z",
+      "reviewerIds": [],
+      "additions": 1095,
+      "deletions": 87,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2750",
+      "number": 2750,
+      "title": "Gen2 test",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2750",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-09T08:43:07Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-09T08:46:48Z",
+      "reviewerIds": [],
+      "additions": 1135,
+      "deletions": 91,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2748",
+      "number": 2748,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2748",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-06T08:21:27Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-06T08:21:52Z",
+      "reviewerIds": [],
+      "additions": 457,
+      "deletions": 73,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2739",
+      "number": 2739,
+      "title": "feat(CX-3873): confirm property save when units change",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2739",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-03T17:26:46Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-06T06:58:51Z",
+      "reviewerIds": [],
+      "additions": 457,
+      "deletions": 73,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-3873"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2744",
+      "number": 2744,
+      "title": "hotfix: issue with reset password for emails",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2744",
+      "repo": "connexus-web-client",
+      "authorId": "cx-rjvysakh",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T21:03:14Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-06T04:30:56Z",
+      "reviewerIds": [],
+      "additions": 40,
+      "deletions": 4,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2745",
+      "number": 2745,
+      "title": "Hotfix/cognito reset email encoding",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2745",
+      "repo": "connexus-web-client",
+      "authorId": "cx-rjvysakh",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T21:04:07Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-06T04:30:41Z",
+      "reviewerIds": [],
+      "additions": 40,
+      "deletions": 4,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2743",
+      "number": 2743,
+      "title": "fix: issue with reset password for emails",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2743",
+      "repo": "connexus-web-client",
+      "authorId": "cx-rjvysakh",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T20:42:06Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-05T20:42:32Z",
+      "reviewerIds": [],
+      "additions": 40,
+      "deletions": 4,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2742",
+      "number": 2742,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2742",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T09:03:05Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-05T09:03:14Z",
+      "reviewerIds": [],
+      "additions": 636,
+      "deletions": 12,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2741",
+      "number": 2741,
+      "title": "fix: table resize",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2741",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T07:46:55Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-05T09:02:40Z",
+      "reviewerIds": [],
+      "additions": 377,
+      "deletions": 1,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2740",
+      "number": 2740,
+      "title": "feat: export vendor",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2740",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-05T05:24:51Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-05T05:56:53Z",
+      "reviewerIds": [],
+      "additions": 259,
+      "deletions": 11,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2738",
+      "number": 2738,
+      "title": "Gen2 stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2738",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T10:59:54Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-02T11:35:29Z",
+      "reviewerIds": [],
+      "additions": 1476,
+      "deletions": 457,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2737",
+      "number": 2737,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2737",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T05:52:18Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-02T05:52:42Z",
+      "reviewerIds": [],
+      "additions": 2,
+      "deletions": 2,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2736",
+      "number": 2736,
+      "title": "fix: upload contract",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2736",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-11-02T05:49:43Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-11-02T05:51:38Z",
+      "reviewerIds": [],
+      "additions": 2,
+      "deletions": 2,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2735",
+      "number": 2735,
+      "title": "Gen2 test",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2735",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T08:41:47Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T11:43:47Z",
+      "reviewerIds": [],
+      "additions": 1511,
+      "deletions": 462,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2729",
+      "number": 2729,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2729",
+      "repo": "connexus-web-client",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-30T04:49:18Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T04:57:15Z",
+      "reviewerIds": [],
+      "additions": 29,
+      "deletions": 144,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2727",
+      "number": 2727,
+      "title": "feat(rfp_export):export_fixes",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2727",
+      "repo": "connexus-web-client",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T11:22:40Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-30T04:48:11Z",
+      "reviewerIds": [],
+      "additions": 29,
+      "deletions": 144,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2728",
+      "number": 2728,
+      "title": "Merge pull request #2726 from Connexus-inc/fix/cx-4143-property-list-column-layout",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2728",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T11:35:42Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-29T11:35:51Z",
+      "reviewerIds": [],
+      "additions": 10,
+      "deletions": 9,
+      "attribution": "human_only",
+      "jiraKeys": [
+        "CX-4143"
+      ],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2726",
+      "number": 2726,
+      "title": "fix(properties): stop property list columns from overlapping",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2726",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T10:30:45Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-29T11:34:25Z",
+      "reviewerIds": [],
+      "additions": 10,
+      "deletions": 9,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2725",
+      "number": 2725,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2725",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T09:53:41Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-29T09:54:27Z",
+      "reviewerIds": [],
+      "additions": 3,
+      "deletions": 3,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2724",
+      "number": 2724,
+      "title": "fix: limit change upload file",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2724",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-29T09:51:21Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-29T09:53:07Z",
+      "reviewerIds": [],
+      "additions": 3,
+      "deletions": 3,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2723",
+      "number": 2723,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2723",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T14:04:05Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T14:04:41Z",
+      "reviewerIds": [],
+      "additions": 304,
+      "deletions": 68,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2718",
+      "number": 2718,
+      "title": "feat(properties): add a comparison filter for property units",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2718",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T11:24:10Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T14:02:12Z",
+      "reviewerIds": [],
+      "additions": 304,
+      "deletions": 68,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2722",
+      "number": 2722,
+      "title": "Gen2 stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2722",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T12:54:04Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T12:56:03Z",
+      "reviewerIds": [],
+      "additions": 265,
+      "deletions": 328,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2721",
+      "number": 2721,
+      "title": "fix(authentication): restore the Gen 1 password email on stage",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2721",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T12:23:31Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T12:24:42Z",
+      "reviewerIds": [],
+      "additions": 265,
+      "deletions": 328,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2720",
+      "number": 2720,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2720",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T12:01:54Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T12:02:03Z",
+      "reviewerIds": [],
+      "additions": 253,
+      "deletions": 328,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2719",
+      "number": 2719,
+      "title": "fix(authentication): use the Gen 1 forgot-password email",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2719",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T11:59:17Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T12:01:08Z",
+      "reviewerIds": [],
+      "additions": 253,
+      "deletions": 328,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2717",
+      "number": 2717,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2717",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T11:09:34Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T11:10:35Z",
+      "reviewerIds": [],
+      "additions": 12,
+      "deletions": 0,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2716",
+      "number": 2716,
+      "title": "fix: gen2 change email from",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2716",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-28T11:05:44Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-28T11:09:08Z",
+      "reviewerIds": [],
+      "additions": 12,
+      "deletions": 0,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2715",
+      "number": 2715,
+      "title": "Gen2 dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2715",
+      "repo": "connexus-web-client",
+      "authorId": "cx-varunw92",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-27T12:17:58Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-27T12:24:24Z",
+      "reviewerIds": [],
+      "additions": 403,
+      "deletions": 139,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2713",
+      "number": 2713,
+      "title": "CX-4100: unify Property Units in property list",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2713",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-27T08:58:18Z",
+      "firstReviewAt": "2026-10-27T09:07:18Z",
+      "mergedAt": "2026-10-27T12:17:39Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 1191,
+      "deletions": 360,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-4100"
       ],
       "unreviewed": false
     },
     {
-      "id": "pr-connexus-524",
-      "number": 524,
-      "title": "migrate feature flags",
-      "url": "https://github.com/neoito/connexus-platform/pull/524",
-      "repo": "connexus-platform",
-      "authorId": "cx-alex",
+      "id": "pr-connexus-connexus-web-client-2714",
+      "number": 2714,
+      "title": "Gen2 main",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2714",
+      "repo": "connexus-web-client",
+      "authorId": "cx-varunw92",
       "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "openedAt": "2026-07-17T15:24:00.000Z",
-      "firstReviewAt": "2026-07-19T11:56:00.000Z",
-      "mergedAt": "2026-07-19T12:56:00.000Z",
+      "sprintId": "40",
+      "openedAt": "2026-10-27T10:14:59Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-27T10:15:14Z",
+      "reviewerIds": [],
+      "additions": 188,
+      "deletions": 72,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2711",
+      "number": 2711,
+      "title": "feat(rfp_export):allow_export_for__10k_rows",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2711",
+      "repo": "connexus-web-client",
+      "authorId": "cx-athulnath-maker",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-26T11:14:09Z",
+      "firstReviewAt": "2026-10-27T10:02:06Z",
+      "mergedAt": "2026-10-27T09:57:30Z",
       "reviewerIds": [
-        "cx-samira"
+        "cx-varunw92"
       ],
-      "additions": 27,
-      "deletions": 14,
-      "attribution": "ai_assisted",
+      "additions": 145,
+      "deletions": 72,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2712",
+      "number": 2712,
+      "title": "HOTFIX(properties): hide units and doors columns on the property list",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2712",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-26T11:16:39Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-26T11:17:16Z",
+      "reviewerIds": [],
+      "additions": 61,
+      "deletions": 54,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2710",
+      "number": 2710,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2710",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-23T09:08:09Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-23T09:08:20Z",
+      "reviewerIds": [],
+      "additions": 0,
+      "deletions": 5,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2709",
+      "number": 2709,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2709",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-23T08:28:28Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-23T08:28:45Z",
+      "reviewerIds": [],
+      "additions": 6601,
+      "deletions": 272,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2708",
+      "number": 2708,
+      "title": "fix: remove duplicate endorsement filter declaration",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2708",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-23T06:40:08Z",
+      "firstReviewAt": "2026-10-23T06:40:55Z",
+      "mergedAt": "2026-10-23T08:21:31Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 0,
+      "deletions": 5,
+      "attribution": "ai_generated",
+      "jiraKeys": [],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2705",
+      "number": 2705,
+      "title": "Feat/cx 4121 property list units doors filter",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2705",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-23T05:26:30Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-23T05:43:53Z",
+      "reviewerIds": [],
+      "additions": 470,
+      "deletions": 154,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2704",
+      "number": 2704,
+      "title": "Feat/cx 4093 filter display",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2704",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-23T05:25:44Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-23T05:43:53Z",
+      "reviewerIds": [],
+      "additions": 369,
+      "deletions": 113,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2706",
+      "number": 2706,
+      "title": "Dev",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2706",
+      "repo": "connexus-web-client",
+      "authorId": "cx-basimneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-23T05:38:14Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-23T05:43:51Z",
+      "reviewerIds": [],
+      "additions": 838,
+      "deletions": 266,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2695",
+      "number": 2695,
+      "title": "feat(filters): cx-4093 show full filter values and relate client to p…",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2695",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-19T09:35:34Z",
+      "firstReviewAt": "2026-10-19T09:43:34Z",
+      "mergedAt": "2026-10-22T12:10:23Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 369,
+      "deletions": 113,
+      "attribution": "ai_generated",
       "jiraKeys": [
-        "CX-150"
+        "CX-4093"
       ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2701",
+      "number": 2701,
+      "title": "feat(properties): cx-4121 add units and doors filters on the property…",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2701",
+      "repo": "connexus-web-client",
+      "authorId": "cx-shakirckneoito",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-21T08:32:47Z",
+      "firstReviewAt": "2026-10-21T08:36:20Z",
+      "mergedAt": "2026-10-22T12:10:03Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 470,
+      "deletions": 154,
+      "attribution": "ai_generated",
+      "jiraKeys": [
+        "CX-4121"
+      ],
+      "unreviewed": false
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2703",
+      "number": 2703,
+      "title": "Test",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2703",
+      "repo": "connexus-web-client",
+      "authorId": "cx-varunw92",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-22T08:15:42Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-22T08:21:23Z",
+      "reviewerIds": [],
+      "additions": 499,
+      "deletions": 95,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2700",
+      "number": 2700,
+      "title": "Gen2 main",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2700",
+      "repo": "connexus-web-client",
+      "authorId": "cx-ajay-dev-m",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-21T07:20:54Z",
+      "firstReviewAt": null,
+      "mergedAt": "2026-10-21T08:12:26Z",
+      "reviewerIds": [],
+      "additions": 30368,
+      "deletions": 95611,
+      "attribution": "human_only",
+      "jiraKeys": [],
+      "unreviewed": true
+    },
+    {
+      "id": "pr-connexus-connexus-web-client-2698",
+      "number": 2698,
+      "title": "Fix/rule with tdd",
+      "url": "https://github.com/Connexus-inc/connexus-web-client/pull/2698",
+      "repo": "connexus-web-client",
+      "authorId": "cx-varunw92",
+      "teamKey": "CONNEXUS",
+      "sprintId": "40",
+      "openedAt": "2026-10-21T05:04:13Z",
+      "firstReviewAt": "2026-10-21T05:09:22Z",
+      "mergedAt": "2026-10-21T05:05:09Z",
+      "reviewerIds": [
+        "cx-github-actions-bot-"
+      ],
+      "additions": 5543,
+      "deletions": 59,
+      "attribution": "human_only",
+      "jiraKeys": [],
       "unreviewed": false
     }
   ],
   "reviewEvents": [
     {
       "id": "rev-connexus-1",
-      "pullRequestId": "pr-connexus-448",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2719",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-30T23:13:16.816Z",
-      "turnaroundHours": 58.67133777777778
+      "sprintId": "40",
+      "reviewedAt": "2026-11-19T08:49:51Z",
+      "turnaroundHours": 0.1436111111111111
     },
     {
       "id": "rev-connexus-2",
-      "pullRequestId": "pr-connexus-449",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2718",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-05T14:05:00.000Z",
-      "turnaroundHours": 51.46666666666667
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T21:46:35Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-3",
-      "pullRequestId": "pr-connexus-449",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2712",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-05T05:29:10.524Z",
-      "turnaroundHours": 42.86959
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T08:07:24Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-4",
-      "pullRequestId": "pr-connexus-452",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-api-2717",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-01T00:43:36.704Z",
-      "turnaroundHours": 58.02686222222222
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T12:39:09Z",
+      "turnaroundHours": 0.12611111111111112
     },
     {
       "id": "rev-connexus-5",
-      "pullRequestId": "pr-connexus-453",
-      "reviewerId": "cx-alex",
+      "pullRequestId": "pr-connexus-connexus-web-api-2716",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-27T14:31:00.000Z",
-      "turnaroundHours": 5.266666666666667
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T11:01:59Z",
+      "turnaroundHours": 0.17444444444444446
     },
     {
       "id": "rev-connexus-6",
-      "pullRequestId": "pr-connexus-453",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2713",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-27T14:31:00.000Z",
-      "turnaroundHours": 5.266666666666667
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T08:14:45Z",
+      "turnaroundHours": 0.11583333333333333
     },
     {
       "id": "rev-connexus-7",
-      "pullRequestId": "pr-connexus-455",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2708",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-04T15:36:00.000Z",
-      "turnaroundHours": 1
+      "sprintId": "40",
+      "reviewedAt": "2026-11-17T05:10:00Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-8",
-      "pullRequestId": "pr-connexus-456",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2707",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-28T19:57:37.891Z",
-      "turnaroundHours": 33.26052527777778
+      "sprintId": "40",
+      "reviewedAt": "2026-11-16T13:02:04Z",
+      "turnaroundHours": 0.10972222222222222
     },
     {
       "id": "rev-connexus-9",
-      "pullRequestId": "pr-connexus-456",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-api-2706",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-28T17:24:05.150Z",
-      "turnaroundHours": 30.701430555555554
+      "sprintId": "40",
+      "reviewedAt": "2026-11-12T07:54:57Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-10",
-      "pullRequestId": "pr-connexus-458",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2701",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-02T09:18:00.000Z",
-      "turnaroundHours": 23
+      "sprintId": "40",
+      "reviewedAt": "2026-11-10T08:49:26Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-11",
-      "pullRequestId": "pr-connexus-460",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2698",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-30T05:22:19.372Z",
-      "turnaroundHours": 41.222047777777775
+      "sprintId": "40",
+      "reviewedAt": "2026-11-09T21:51:03Z",
+      "turnaroundHours": 0.13111111111111112
     },
     {
       "id": "rev-connexus-12",
-      "pullRequestId": "pr-connexus-460",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-api-2691",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-30T21:02:57.951Z",
-      "turnaroundHours": 56.899430833333334
+      "sprintId": "40",
+      "reviewedAt": "2026-11-06T11:34:47Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-13",
-      "pullRequestId": "pr-connexus-461",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2696",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-05T00:44:39.132Z",
-      "turnaroundHours": 33.59420333333333
+      "sprintId": "40",
+      "reviewedAt": "2026-11-09T12:51:58Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-14",
-      "pullRequestId": "pr-connexus-464",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2692",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-01T06:03:02.215Z",
-      "turnaroundHours": 14.850615277777777
+      "sprintId": "40",
+      "reviewedAt": "2026-11-09T06:23:30Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-15",
-      "pullRequestId": "pr-connexus-464",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2683",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-01T11:43:00.000Z",
-      "turnaroundHours": 20.516666666666666
+      "sprintId": "40",
+      "reviewedAt": "2026-11-03T17:31:08Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-16",
-      "pullRequestId": "pr-connexus-466",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2689",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-29T14:49:00.000Z",
-      "turnaroundHours": 51.25
+      "sprintId": "40",
+      "reviewedAt": "2026-11-06T06:26:37Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-17",
-      "pullRequestId": "pr-connexus-466",
-      "reviewerId": "cx-alex",
+      "pullRequestId": "pr-connexus-connexus-web-api-2685",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-08-28T04:10:09.332Z",
-      "turnaroundHours": 16.60259222222222
+      "sprintId": "40",
+      "reviewedAt": "2026-11-04T09:59:16Z",
+      "turnaroundHours": 0.1363888888888889
     },
     {
       "id": "rev-connexus-18",
-      "pullRequestId": "pr-connexus-467",
-      "reviewerId": "cx-jordan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2684",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "37",
-      "reviewedAt": "2026-09-02T05:53:52.853Z",
-      "turnaroundHours": 65.94801472222223
+      "sprintId": "40",
+      "reviewedAt": "2026-11-04T09:29:35Z",
+      "turnaroundHours": 0.11277777777777778
     },
     {
       "id": "rev-connexus-19",
-      "pullRequestId": "pr-connexus-469",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2680",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-18T08:48:45.770Z",
-      "turnaroundHours": 70.99604722222222
+      "sprintId": "40",
+      "reviewedAt": "2026-11-02T08:13:30Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-20",
-      "pullRequestId": "pr-connexus-471",
-      "reviewerId": "cx-alex",
+      "pullRequestId": "pr-connexus-connexus-web-api-2677",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-18T10:25:00.000Z",
-      "turnaroundHours": 23.316666666666666
+      "sprintId": "40",
+      "reviewedAt": "2026-10-30T10:03:46Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-21",
-      "pullRequestId": "pr-connexus-473",
-      "reviewerId": "cx-jordan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2655",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-15T16:24:00.000Z",
-      "turnaroundHours": 1
+      "sprintId": "40",
+      "reviewedAt": "2026-10-19T14:27:59Z",
+      "turnaroundHours": 0.11388888888888889
     },
     {
       "id": "rev-connexus-22",
-      "pullRequestId": "pr-connexus-475",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-api-2592",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-23T21:40:06.585Z",
-      "turnaroundHours": 58.8351625
+      "sprintId": "40",
+      "reviewedAt": "2026-10-05T08:33:03Z",
+      "turnaroundHours": 0.10694444444444444
     },
     {
       "id": "rev-connexus-23",
-      "pullRequestId": "pr-connexus-477",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-api-2668",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-23T08:52:04.860Z",
-      "turnaroundHours": 43.068016666666665
+      "sprintId": "40",
+      "reviewedAt": "2026-10-29T11:25:40Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-24",
-      "pullRequestId": "pr-connexus-477",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2667",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-23T09:24:00.000Z",
-      "turnaroundHours": 43.6
+      "sprintId": "40",
+      "reviewedAt": "2026-10-29T10:33:09Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-25",
-      "pullRequestId": "pr-connexus-480",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-api-2665",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-16T03:47:32.098Z",
-      "turnaroundHours": 37.608916111111114
+      "sprintId": "40",
+      "reviewedAt": "2026-10-28T11:25:08Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-26",
-      "pullRequestId": "pr-connexus-480",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2662",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-16T21:03:11.692Z",
-      "turnaroundHours": 54.86991444444445
+      "sprintId": "40",
+      "reviewedAt": "2026-10-27T09:02:08Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-27",
-      "pullRequestId": "pr-connexus-481",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-api-2661",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-21T13:19:57.611Z",
-      "turnaroundHours": 23.699336388888888
+      "sprintId": "40",
+      "reviewedAt": "2026-10-26T11:17:25Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-28",
-      "pullRequestId": "pr-connexus-485",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-api-2659",
+      "reviewerId": "cx-cursor-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-19T13:14:39.813Z",
-      "turnaroundHours": 3.427725833333333
+      "sprintId": "40",
+      "reviewedAt": "2026-10-21T08:35:03Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-29",
-      "pullRequestId": "pr-connexus-486",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-client-2785",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-19T12:17:17.042Z",
-      "turnaroundHours": 48.98806722222222
+      "sprintId": "40",
+      "reviewedAt": "2026-11-20T08:27:17Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-30",
-      "pullRequestId": "pr-connexus-489",
-      "reviewerId": "cx-priya",
+      "pullRequestId": "pr-connexus-connexus-web-client-2768",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "36",
-      "reviewedAt": "2026-08-15T13:00:44.054Z",
-      "turnaroundHours": 22.828903888888888
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T09:04:50Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-31",
-      "pullRequestId": "pr-connexus-494",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-client-2767",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-07-31T15:33:12.850Z",
-      "turnaroundHours": 26.77023611111111
+      "sprintId": "40",
+      "reviewedAt": "2026-11-18T08:04:04Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-32",
-      "pullRequestId": "pr-connexus-494",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-client-2764",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-07-31T02:26:53.105Z",
-      "turnaroundHours": 13.664751388888888
+      "sprintId": "40",
+      "reviewedAt": "2026-11-17T12:13:08Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-33",
-      "pullRequestId": "pr-connexus-496",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-client-2763",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-07T10:05:00.000Z",
-      "turnaroundHours": 19.8
+      "sprintId": "40",
+      "reviewedAt": "2026-11-17T07:33:24Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-34",
-      "pullRequestId": "pr-connexus-496",
-      "reviewerId": "cx-jordan",
+      "pullRequestId": "pr-connexus-connexus-web-client-2713",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-07T10:05:00.000Z",
-      "turnaroundHours": 19.8
+      "sprintId": "40",
+      "reviewedAt": "2026-10-27T09:07:18Z",
+      "turnaroundHours": 0.15
     },
     {
       "id": "rev-connexus-35",
-      "pullRequestId": "pr-connexus-499",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-client-2711",
+      "reviewerId": "cx-varunw92",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-04T15:40:00.000Z",
-      "turnaroundHours": 53.05
+      "sprintId": "40",
+      "reviewedAt": "2026-10-27T10:02:06Z",
+      "turnaroundHours": 22.799166666666668
     },
     {
       "id": "rev-connexus-36",
-      "pullRequestId": "pr-connexus-500",
-      "reviewerId": "cx-samira",
+      "pullRequestId": "pr-connexus-connexus-web-client-2708",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-05T23:32:32.671Z",
-      "turnaroundHours": 56.259075277777775
+      "sprintId": "40",
+      "reviewedAt": "2026-10-23T06:40:55Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-37",
-      "pullRequestId": "pr-connexus-502",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-client-2695",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-05T04:38:28.836Z",
-      "turnaroundHours": 38.274676666666664
+      "sprintId": "40",
+      "reviewedAt": "2026-10-19T09:43:34Z",
+      "turnaroundHours": 0.13333333333333333
     },
     {
       "id": "rev-connexus-38",
-      "pullRequestId": "pr-connexus-505",
-      "reviewerId": "cx-morgan",
+      "pullRequestId": "pr-connexus-connexus-web-client-2701",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-01T16:46:00.000Z",
-      "turnaroundHours": 6.333333333333333
+      "sprintId": "40",
+      "reviewedAt": "2026-10-21T08:36:20Z",
+      "turnaroundHours": 0.1
     },
     {
       "id": "rev-connexus-39",
-      "pullRequestId": "pr-connexus-505",
-      "reviewerId": "cx-alex",
+      "pullRequestId": "pr-connexus-connexus-web-client-2698",
+      "reviewerId": "cx-github-actions-bot-",
       "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-01T16:46:00.000Z",
-      "turnaroundHours": 6.333333333333333
-    },
-    {
-      "id": "rev-connexus-40",
-      "pullRequestId": "pr-connexus-508",
-      "reviewerId": "cx-jordan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-09T08:13:30.572Z",
-      "turnaroundHours": 66.94182555555555
-    },
-    {
-      "id": "rev-connexus-41",
-      "pullRequestId": "pr-connexus-509",
-      "reviewerId": "cx-samira",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-08-08T04:43:26.788Z",
-      "turnaroundHours": 19.157441111111112
-    },
-    {
-      "id": "rev-connexus-42",
-      "pullRequestId": "pr-connexus-512",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "35",
-      "reviewedAt": "2026-07-31T11:18:00.000Z",
-      "turnaroundHours": 24.05
-    },
-    {
-      "id": "rev-connexus-43",
-      "pullRequestId": "pr-connexus-513",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-17T12:49:00.000Z",
-      "turnaroundHours": 1
-    },
-    {
-      "id": "rev-connexus-44",
-      "pullRequestId": "pr-connexus-514",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-22T06:49:19.359Z",
-      "turnaroundHours": 39.9053775
-    },
-    {
-      "id": "rev-connexus-45",
-      "pullRequestId": "pr-connexus-517",
-      "reviewerId": "cx-jordan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-18T14:51:20.197Z",
-      "turnaroundHours": 29.755610277777777
-    },
-    {
-      "id": "rev-connexus-46",
-      "pullRequestId": "pr-connexus-517",
-      "reviewerId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-18T01:50:19.975Z",
-      "turnaroundHours": 16.738881944444444
-    },
-    {
-      "id": "rev-connexus-47",
-      "pullRequestId": "pr-connexus-519",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-23T15:26:00.000Z",
-      "turnaroundHours": 3.9833333333333334
-    },
-    {
-      "id": "rev-connexus-48",
-      "pullRequestId": "pr-connexus-520",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-23T16:24:32.315Z",
-      "turnaroundHours": 25.575643055555556
-    },
-    {
-      "id": "rev-connexus-49",
-      "pullRequestId": "pr-connexus-521",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-18T05:30:07.202Z",
-      "turnaroundHours": 40.33533388888889
-    },
-    {
-      "id": "rev-connexus-50",
-      "pullRequestId": "pr-connexus-521",
-      "reviewerId": "cx-alex",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-18T09:01:00.000Z",
-      "turnaroundHours": 43.85
-    },
-    {
-      "id": "rev-connexus-51",
-      "pullRequestId": "pr-connexus-522",
-      "reviewerId": "cx-morgan",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-20T10:18:00.000Z",
-      "turnaroundHours": 20.883333333333333
-    },
-    {
-      "id": "rev-connexus-52",
-      "pullRequestId": "pr-connexus-524",
-      "reviewerId": "cx-samira",
-      "teamKey": "CONNEXUS",
-      "sprintId": "34",
-      "reviewedAt": "2026-07-19T11:56:00.000Z",
-      "turnaroundHours": 44.53333333333333
+      "sprintId": "40",
+      "reviewedAt": "2026-10-21T05:09:22Z",
+      "turnaroundHours": 0.1
     }
   ],
   "issuesResolvedByContributor": {
-    "cx-jordan": [
-      "CX-103",
-      "CX-104",
-      "CX-105",
-      "CX-111",
-      "CX-149"
+    "cx-ajay-dev-m": [],
+    "cx-athulnath-maker": [],
+    "cx-basimneoito": [
+      "CX-4180",
+      "CX-4132",
+      "CX-4148",
+      "CX-4143"
     ],
-    "cx-samira": [
-      "CX-106",
-      "CX-127",
-      "CX-141",
-      "CX-148"
+    "cx-coryconnexus": [],
+    "cx-cursor-bot-": [],
+    "cx-github-actions-bot-": [],
+    "cx-rakhesh-neoito": [],
+    "cx-rameshpr-neoito": [],
+    "cx-rjvysakh": [],
+    "cx-shakirckneoito": [
+      "CX-4182",
+      "CX-4180",
+      "CX-3873",
+      "CX-4100",
+      "CX-4121",
+      "CX-4183",
+      "CX-2254",
+      "CX-3820",
+      "CX-4093"
     ],
-    "cx-alex": [
-      "CX-108",
-      "CX-109",
-      "CX-110",
-      "CX-116",
-      "CX-123",
-      "CX-125",
-      "CX-126",
-      "CX-128",
-      "CX-134",
-      "CX-135",
-      "CX-143",
-      "CX-150"
-    ],
-    "cx-morgan": [
-      "CX-102",
-      "CX-114",
-      "CX-121",
-      "CX-122",
-      "CX-129",
-      "CX-133",
-      "CX-144",
-      "CX-145"
-    ],
-    "cx-priya": [
-      "CX-100",
-      "CX-101",
-      "CX-107",
-      "CX-112",
-      "CX-113",
-      "CX-115",
-      "CX-117",
-      "CX-118",
-      "CX-119",
-      "CX-120",
-      "CX-124",
-      "CX-130",
-      "CX-131",
-      "CX-132",
-      "CX-136",
-      "CX-137",
-      "CX-138",
-      "CX-139",
-      "CX-140",
-      "CX-142",
-      "CX-146",
-      "CX-147"
-    ]
+    "cx-varunw92": []
   },
   "issuesResolvedByContributorSprint": {
-    "cx-jordan": {
-      "34": [
-        "CX-149"
-      ],
-      "35": [],
-      "36": [],
-      "37": [
-        "CX-103",
-        "CX-104",
-        "CX-105",
-        "CX-111"
+    "cx-ajay-dev-m": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-athulnath-maker": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-basimneoito": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": [
+        "CX-4180",
+        "CX-4132",
+        "CX-4148",
+        "CX-4143"
       ]
     },
-    "cx-samira": {
-      "34": [
-        "CX-148"
-      ],
-      "35": [
-        "CX-141"
-      ],
-      "36": [
-        "CX-127"
-      ],
-      "37": [
-        "CX-106"
+    "cx-coryconnexus": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-cursor-bot-": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-github-actions-bot-": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-rakhesh-neoito": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-rameshpr-neoito": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-rjvysakh": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
+    },
+    "cx-shakirckneoito": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": [
+        "CX-4182",
+        "CX-4180",
+        "CX-3873",
+        "CX-4100",
+        "CX-4121",
+        "CX-4183",
+        "CX-2254",
+        "CX-3820",
+        "CX-4093"
       ]
     },
-    "cx-alex": {
-      "34": [
-        "CX-143",
-        "CX-150"
-      ],
-      "35": [
-        "CX-134",
-        "CX-135"
-      ],
-      "36": [
-        "CX-116",
-        "CX-123",
-        "CX-125",
-        "CX-126",
-        "CX-128"
-      ],
-      "37": [
-        "CX-108",
-        "CX-109",
-        "CX-110"
-      ]
-    },
-    "cx-morgan": {
-      "34": [
-        "CX-144",
-        "CX-145"
-      ],
-      "35": [
-        "CX-129",
-        "CX-133"
-      ],
-      "36": [
-        "CX-121",
-        "CX-122"
-      ],
-      "37": [
-        "CX-102",
-        "CX-114"
-      ]
-    },
-    "cx-priya": {
-      "34": [
-        "CX-142",
-        "CX-146",
-        "CX-147"
-      ],
-      "35": [
-        "CX-130",
-        "CX-131",
-        "CX-132",
-        "CX-136",
-        "CX-137",
-        "CX-138",
-        "CX-139",
-        "CX-140"
-      ],
-      "36": [
-        "CX-117",
-        "CX-118",
-        "CX-119",
-        "CX-120",
-        "CX-124"
-      ],
-      "37": [
-        "CX-100",
-        "CX-101",
-        "CX-107",
-        "CX-112",
-        "CX-113",
-        "CX-115"
-      ]
+    "cx-varunw92": {
+      "37": [],
+      "38": [],
+      "39": [],
+      "40": []
     }
   },
   "ticketStatsByContributorSprint": {
-    "cx-jordan": {
-      "34": {
-        "ticketsWorkedOn": 1,
-        "storyPointsCompleted": 8,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
-      "35": {
-        "ticketsWorkedOn": 2,
-        "storyPointsCompleted": 10,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
-      "36": {
-        "ticketsWorkedOn": 3,
-        "storyPointsCompleted": 4,
-        "ticketsSkipped": 1,
-        "storyPointsSkipped": 3
-      },
+    "cx-ajay-dev-m": {
       "37": {
-        "ticketsWorkedOn": 5,
-        "storyPointsCompleted": 21,
-        "ticketsSkipped": 1,
-        "storyPointsSkipped": 1
-      }
-    },
-    "cx-samira": {
-      "34": {
-        "ticketsWorkedOn": 1,
-        "storyPointsCompleted": 2,
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
         "ticketsSkipped": 0,
         "storyPointsSkipped": 0
       },
-      "35": {
-        "ticketsWorkedOn": 1,
-        "storyPointsCompleted": 1,
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
         "ticketsSkipped": 0,
         "storyPointsSkipped": 0
       },
-      "36": {
-        "ticketsWorkedOn": 1,
-        "storyPointsCompleted": 1,
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
         "ticketsSkipped": 0,
         "storyPointsSkipped": 0
       },
-      "37": {
-        "ticketsWorkedOn": 1,
-        "storyPointsCompleted": 2,
+      "40": {
+        "ticketsWorkedOn": 24,
+        "storyPointsCompleted": 0,
         "ticketsSkipped": 0,
         "storyPointsSkipped": 0
       }
     },
-    "cx-alex": {
-      "34": {
-        "ticketsWorkedOn": 2,
-        "storyPointsCompleted": 2,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
-      "35": {
-        "ticketsWorkedOn": 2,
-        "storyPointsCompleted": 10,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
-      "36": {
-        "ticketsWorkedOn": 6,
-        "storyPointsCompleted": 13,
-        "ticketsSkipped": 1,
-        "storyPointsSkipped": 5
-      },
+    "cx-athulnath-maker": {
       "37": {
-        "ticketsWorkedOn": 3,
-        "storyPointsCompleted": 12,
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 16,
+        "storyPointsCompleted": 0,
         "ticketsSkipped": 0,
         "storyPointsSkipped": 0
       }
     },
-    "cx-morgan": {
-      "34": {
-        "ticketsWorkedOn": 2,
-        "storyPointsCompleted": 4,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
-      "35": {
-        "ticketsWorkedOn": 2,
-        "storyPointsCompleted": 9,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
-      "36": {
-        "ticketsWorkedOn": 2,
-        "storyPointsCompleted": 8,
-        "ticketsSkipped": 0,
-        "storyPointsSkipped": 0
-      },
+    "cx-basimneoito": {
       "37": {
-        "ticketsWorkedOn": 2,
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 38,
         "storyPointsCompleted": 4,
         "ticketsSkipped": 0,
         "storyPointsSkipped": 0
       }
     },
-    "cx-priya": {
-      "34": {
+    "cx-coryconnexus": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 2,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-cursor-bot-": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-github-actions-bot-": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-rakhesh-neoito": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
         "ticketsWorkedOn": 4,
-        "storyPointsCompleted": 16,
-        "ticketsSkipped": 1,
-        "storyPointsSkipped": 2
-      },
-      "35": {
-        "ticketsWorkedOn": 11,
-        "storyPointsCompleted": 40,
-        "ticketsSkipped": 3,
-        "storyPointsSkipped": 7
-      },
-      "36": {
-        "ticketsWorkedOn": 6,
-        "storyPointsCompleted": 17,
-        "ticketsSkipped": 1,
-        "storyPointsSkipped": 1
-      },
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-rameshpr-neoito": {
       "37": {
-        "ticketsWorkedOn": 7,
-        "storyPointsCompleted": 25,
-        "ticketsSkipped": 1,
-        "storyPointsSkipped": 5
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 3,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-rjvysakh": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 4,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-shakirckneoito": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 33,
+        "storyPointsCompleted": 21,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      }
+    },
+    "cx-varunw92": {
+      "37": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "38": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "39": {
+        "ticketsWorkedOn": 0,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
+      },
+      "40": {
+        "ticketsWorkedOn": 6,
+        "storyPointsCompleted": 0,
+        "ticketsSkipped": 0,
+        "storyPointsSkipped": 0
       }
     }
   }
