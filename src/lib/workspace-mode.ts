@@ -43,7 +43,7 @@ export type SectionTab = {
 };
 
 /** Top-bar section tabs for the Connexus Overview shell. */
-export function getSectionTabs(): SectionTab[] {
+export function getSectionTabs(email?: string | null): SectionTab[] {
   return [
     { href: "/dashboard", label: "Overview" },
     { href: "/delivery-analysis", label: "Delivery" },
@@ -53,7 +53,7 @@ export function getSectionTabs(): SectionTab[] {
     { href: "/qa", label: "QA" },
     { href: "/governance", label: "Compliance" },
     { href: "/agents", label: "Agents" },
-  ].filter((tab) => isNavHrefEnabled(tab.href));
+  ].filter((tab) => isNavHrefEnabled(tab.href, email));
 }
 
 export type NavItem = {
@@ -132,8 +132,11 @@ function flattenEnterpriseNavLayout(layout: EnterpriseNavLayout): NavItem[] {
   ];
 }
 
-function filterFlagEnabledItems(items: NavItem[]): NavItem[] {
-  return items.filter((item) => isNavHrefEnabled(item.href));
+function filterFlagEnabledItems(
+  items: NavItem[],
+  email?: string | null,
+): NavItem[] {
+  return items.filter((item) => isNavHrefEnabled(item.href, email));
 }
 
 function isNavItemAllowedForRole(item: NavItem, userRole?: UserRole): boolean {
@@ -163,27 +166,31 @@ export function resolveNavItem(
 export function getResolvedEnterpriseNavLayout(
   gates: IntegrationNavGates = DEFAULT_INTEGRATION_NAV_GATES,
   userRole?: UserRole,
-  options?: { activationMode?: boolean; hasDna?: boolean },
+  options?: { activationMode?: boolean; hasDna?: boolean; email?: string | null },
 ): ResolvedEnterpriseNavLayout {
   const layout = options?.activationMode
     ? getActivationNavLayout(Boolean(options.hasDna))
     : getEnterpriseNavLayout();
+  const email = options?.email;
 
   return {
-    topItems: filterRoleAllowedItems(filterFlagEnabledItems(layout.topItems), userRole).map(
-      (item) => resolveNavItem(item, gates),
-    ),
+    topItems: filterRoleAllowedItems(
+      filterFlagEnabledItems(layout.topItems, email),
+      userRole,
+    ).map((item) => resolveNavItem(item, gates)),
     sections: layout.sections
       .map((section) => ({
         ...section,
-        items: filterRoleAllowedItems(filterFlagEnabledItems(section.items), userRole).map(
-          (item) => resolveNavItem(item, gates),
-        ),
+        items: filterRoleAllowedItems(
+          filterFlagEnabledItems(section.items, email),
+          userRole,
+        ).map((item) => resolveNavItem(item, gates)),
       }))
       .filter((section) => section.items.length > 0),
-    bottomItems: filterRoleAllowedItems(filterFlagEnabledItems(layout.bottomItems), userRole).map(
-      (item) => resolveNavItem(item, gates),
-    ),
+    bottomItems: filterRoleAllowedItems(
+      filterFlagEnabledItems(layout.bottomItems, email),
+      userRole,
+    ).map((item) => resolveNavItem(item, gates)),
   };
 }
 
@@ -191,8 +198,9 @@ export function getResolvedEnterpriseNavLayout(
 export function getEnabledNavForMode(
   _mode: WorkspaceMode,
   gates: IntegrationNavGates = DEFAULT_INTEGRATION_NAV_GATES,
+  email?: string | null,
 ): NavItem[] {
-  const layout = getResolvedEnterpriseNavLayout(gates);
+  const layout = getResolvedEnterpriseNavLayout(gates, undefined, { email });
   return [
     ...layout.topItems,
     ...layout.sections.flatMap((section) => section.items),
@@ -200,12 +208,15 @@ export function getEnabledNavForMode(
   ];
 }
 
-export function getEnabledHomePath(mode: WorkspaceMode): string {
+export function getEnabledHomePath(
+  mode: WorkspaceMode,
+  email?: string | null,
+): string {
   if (mode === "ENTERPRISE") {
-    if (isNavHrefEnabled("/dashboard")) return "/dashboard";
-    const tabs = getSectionTabs();
+    if (isNavHrefEnabled("/dashboard", email)) return "/dashboard";
+    const tabs = getSectionTabs(email);
     if (tabs.length > 0) return tabs[0]!.href;
-    const layout = getResolvedEnterpriseNavLayout();
+    const layout = getResolvedEnterpriseNavLayout(undefined, undefined, { email });
     const primary = layout.topItems.find((item) => item.primary);
     if (primary) return primary.resolvedHref;
     if (layout.topItems.length > 0) return layout.topItems[0].resolvedHref;
@@ -213,7 +224,7 @@ export function getEnabledHomePath(mode: WorkspaceMode): string {
     return "/integrations";
   }
 
-  const nav = getEnabledNavForMode(mode);
+  const nav = getEnabledNavForMode(mode, undefined, email);
   const primary = nav.find((item) => item.primary);
   if (primary) return primary.href;
   if (nav.length > 0) return nav[0].href;

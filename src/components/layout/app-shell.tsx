@@ -76,7 +76,10 @@ export function AppShell({
   const showMobileNav = !hideMobileNav && !showOpsQuickNav;
   const overviewMode = usesConnexusChrome(pathname);
 
-  const destinations = useMemo(() => getSectionTabs(), []);
+  const destinations = useMemo(
+    () => getSectionTabs(session.email),
+    [session.email],
+  );
   const dateRangeLabel =
     chrome.activeSprintLabel ??
     chrome.sprints[0]?.label ??
@@ -144,6 +147,7 @@ export function AppShell({
             userRole={session.role}
             activationMode={activationMode}
             hasDna={hasDna}
+            email={session.email}
           />
         ) : null}
       </div>

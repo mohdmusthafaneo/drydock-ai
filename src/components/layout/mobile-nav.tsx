@@ -9,6 +9,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { OverviewLink } from "@/components/overview/overview-link";
+import { isNavHrefEnabled } from "@/lib/feature-flags";
 import { cn } from "@/lib/utils";
 
 const MOBILE_PINS: Array<{ href: string; label: string; icon: LucideIcon }> = [
@@ -24,18 +25,21 @@ type MobileNavProps = {
   activationMode?: boolean;
   hasDna?: boolean;
   steep?: boolean;
+  email?: string | null;
 };
 
-export function MobileNav(_props?: MobileNavProps) {
-  void _props;
+export function MobileNav(props?: MobileNavProps) {
   const pathname = usePathname();
+  const pins = MOBILE_PINS.filter((item) =>
+    isNavHrefEnabled(item.href, props?.email),
+  );
 
   return (
     <nav
       data-slot="mobile-nav"
       className="fixed bottom-0 left-0 right-0 z-50 flex border-t border-border bg-pure-white pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
-      {MOBILE_PINS.map((item) => {
+      {pins.map((item) => {
         const Icon = item.icon;
         const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
         return (

@@ -1,6 +1,7 @@
 /**
  * Sidebar navigation feature flags.
  * Edit NAV_FEATURE_FLAGS to enable pages — see feature-flag.md.
+ * Per-email disables: NAV_FEATURE_FLAG_EMAIL_DISABLES.
  * Future: resolve flags via PostHog in isNavFeatureEnabled().
  */
 
@@ -56,6 +57,33 @@ export const NAV_FEATURE_FLAGS: Record<NavFeatureFlagId, boolean> = {
   "nav.mvp_new": false,
 };
 
+/**
+ * Per-email nav disables. Flags listed here are off for that user even when
+ * globally enabled in NAV_FEATURE_FLAGS (hides tabs and blocks direct access).
+ */
+export const NAV_FEATURE_FLAG_EMAIL_DISABLES: Record<
+  string,
+  readonly NavFeatureFlagId[]
+> = {
+  "connexus@neoito.com": ["nav.ai", "nav.qa"],
+};
+
+function normalizeEmail(email?: string | null): string | null {
+  if (!email) return null;
+  const trimmed = email.trim().toLowerCase();
+  return trimmed.length > 0 ? trimmed : null;
+}
+
+function isDisabledForEmail(
+  id: NavFeatureFlagId,
+  email?: string | null,
+): boolean {
+  const key = normalizeEmail(email);
+  if (!key) return false;
+  const disables = NAV_FEATURE_FLAG_EMAIL_DISABLES[key];
+  return Boolean(disables?.includes(id));
+}
+
 const NAV_HREF_TO_FLAG: Record<string, NavFeatureFlagId> = {
   "/briefing": "nav.briefing",
   "/ledger": "nav.ledger",
@@ -92,13 +120,21 @@ const EXTRA_PATH_PREFIXES: { prefix: string; flag: NavFeatureFlagId }[] = [
   { prefix: "/discovery", flag: "nav.governance" },
   { prefix: "/delivery-dna", flag: "nav.governance" },
 ];
-export function isNavFeatureEnabled(id: NavFeatureFlagId): boolean {
-  return NAV_FEATURE_FLAGS[id] ?? false;
+export function isNavFeatureEnabled(
+  id: NavFeatureFlagId,
+  email?: string | null,
+): boolean {
+  if (!(NAV_FEATURE_FLAGS[id] ?? false)) return false;
+  if (isDisabledForEmail(id, email)) return false;
+  return true;
 }
 
-export function isNavHrefEnabled(href: string): boolean {
+export function isNavHrefEnabled(
+  href: string,
+  email?: string | null,
+): boolean {
   const flag = NAV_HREF_TO_FLAG[href];
-  return flag ? NAV_FEATURE_FLAGS[flag] : true;
+  return flag ? isNavFeatureEnabled(flag, email) : true;
 }
 
 function resolvePathFlag(pathname: string): NavFeatureFlagId | null {
@@ -120,13 +156,16 @@ function resolvePathFlag(pathname: string): NavFeatureFlagId | null {
 }
 
 /** Whether a platform pathname is allowed under current nav flags */
-export function isNavPathEnabled(pathname: string): boolean {
+export function isNavPathEnabled(
+  pathname: string,
+  email?: string | null,
+): boolean {
   // Extra prefixes bypass NAV_HREF_TO_FLAG
   for (const { prefix, flag } of EXTRA_PATH_PREFIXES) {
-    if (pathname.startsWith(prefix)) return !!NAV_FEATURE_FLAGS[flag];
+    if (pathname.startsWith(prefix)) return isNavFeatureEnabled(flag, email);
   }
   const flag = resolvePathFlag(pathname);
-  return flag ? !!NAV_FEATURE_FLAGS[flag] : true;
+  return flag ? isNavFeatureEnabled(flag, email) : true;
 }
 
 export function getDefaultLandingPath(): string {

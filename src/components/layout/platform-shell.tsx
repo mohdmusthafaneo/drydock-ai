@@ -36,7 +36,7 @@ export async function PlatformShell({
     completedStepIds: ctx.completedStepIds,
   });
 
-  if (pathname && !isNavPathEnabled(pathname)) {
+  if (pathname && !isNavPathEnabled(pathname, session.email)) {
     redirect(homePath);
   }
 

@@ -39,9 +39,9 @@ function sprintName(sprint: TopBarSprint): string {
   return sprint.label;
 }
 
-function SectionTabs() {
+function SectionTabs({ email }: { email?: string | null }) {
   const pathname = usePathname();
-  const tabs = getSectionTabs();
+  const tabs = getSectionTabs(email);
 
   return (
     <nav
@@ -250,7 +250,7 @@ export function TopBar({
       data-slot="top-bar"
       className="z-10 flex h-[54px] shrink-0 items-stretch justify-between border-b border-border-soft bg-[rgba(255,255,255,0.8)] pr-6 pl-[34px]"
     >
-      <SectionTabs />
+      <SectionTabs email={session.email} />
       <div className="flex shrink-0 items-center gap-[11px]">
         <DateRangeButton
           dateRangeLabel={dateRangeLabel}
