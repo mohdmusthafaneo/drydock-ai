@@ -320,6 +320,8 @@ function buildKpiPack(m) {
 }
 
 function buildDeliveryPack(m) {
+  // Connexus Jira export has no duedate field — do not invent due-date hygiene.
+  // Do not map sprints to fake fixVersions (that produced false "version slip").
   return {
     overdue: 0,
     resolvedLast7d: m.resolvedLast7d,
@@ -329,18 +331,11 @@ function buildDeliveryPack(m) {
       done: m.done,
     },
     openIssues: m.openCount,
-    missingDueDateInProgress: m.inProgress,
+    missingDueDateInProgress: 0,
     staleOpen: m.staleOpen,
     missingEstimates: m.missingEstimates,
     unassigned: m.unassigned,
-    versions: SPRINTS.map((s) => ({
-      id: `sprint-${s.id}`,
-      name: s.name,
-      released: s.state === "closed",
-      releaseDate: s.end,
-      overdue: s.state === "active" && Date.parse(s.end) < AS_OF.getTime(),
-      openIssuesInVersion: metricsBySprintId[s.id].openCount,
-    })),
+    versions: [],
   };
 }
 

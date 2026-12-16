@@ -20,8 +20,9 @@ type OverviewLeaf = {
   empty: boolean;
 };
 
-/** Leadership approvals are not in the Jira export — keep mock count. */
+/** Leadership approvals are not in the Jira export — default mock for TPT only. */
 const MOCK_LEADERSHIP = { count: 1, href: "/approvals" } as const;
+const EMPTY_LEADERSHIP = { count: 0, href: "/dashboard" } as const;
 
 function mutableClone<T>(value: T): T {
   return JSON.parse(JSON.stringify(value)) as T;
@@ -125,12 +126,17 @@ function leafFromDerived(kpis: DerivedKpis, charts: DerivedCharts): OverviewLeaf
         ? {
             count: kpis.attention_count,
             message: kpis.attention_message,
-            href: "/attention",
+            href: "/delivery-analysis?riskFocus=schedule#schedule-risk",
           }
         : null,
     leadership: { ...MOCK_LEADERSHIP },
     empty: false,
   };
+}
+
+/** Clear leadership mock when the org has no approvals evidence. */
+export function withEmptyLeadership(leaf: OverviewLeaf): OverviewLeaf {
+  return { ...leaf, leadership: { ...EMPTY_LEADERSHIP } };
 }
 
 function teamPatch(

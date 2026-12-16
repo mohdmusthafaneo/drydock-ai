@@ -11,6 +11,8 @@ export function LeadershipCard({
   leadership: OverviewDashboardModel["leadership"];
   className?: string;
 }) {
+  if (!leadership.count) return null;
+
   return (
     <div
       className={cn(

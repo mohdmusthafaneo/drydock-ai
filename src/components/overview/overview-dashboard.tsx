@@ -52,10 +52,18 @@ export function OverviewDashboard({
       </div>
 
       {/* Row 4: Attention + Leadership — designer 1.9fr 1fr */}
-      <div className="grid gap-3 lg:grid-cols-[1.9fr_1fr]">
-        <AttentionBanner attention={model.attention} />
-        <LeadershipCard leadership={model.leadership} />
-      </div>
+      {model.attention || model.leadership.count > 0 ? (
+        <div
+          className={
+            model.attention && model.leadership.count > 0
+              ? "grid gap-3 lg:grid-cols-[1.9fr_1fr]"
+              : "grid gap-3"
+          }
+        >
+          {model.attention ? <AttentionBanner attention={model.attention} /> : null}
+          <LeadershipCard leadership={model.leadership} />
+        </div>
+      ) : null}
     </div>
   );
 }

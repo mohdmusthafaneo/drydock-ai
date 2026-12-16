@@ -29,24 +29,13 @@ const TPT_MEMBERS: SettingsData["members"] = [
   },
 ];
 
+/** Only the signed-in demo admin — no fabricated @connexus.example roster. */
 export const CONNEXUS_SETTINGS_MEMBERS: SettingsData["members"] = [
   {
     id: "usr-connexus-admin",
     name: "Connexus Admin",
     email: "connexus@neoito.com",
     role: "ORG_ADMIN",
-  },
-  {
-    id: "usr-connexus-delivery",
-    name: "Delivery Lead",
-    email: "delivery@connexus.example",
-    role: "DELIVERY_MANAGER",
-  },
-  {
-    id: "usr-connexus-qa",
-    name: "QA Lead",
-    email: "qa@connexus.example",
-    role: "QA_LEAD",
   },
 ];
 

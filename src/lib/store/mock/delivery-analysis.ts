@@ -303,7 +303,7 @@ function createDeliveryBuilders(derived: OverviewDerivedPack) {
     if (kpis.blocked > 0) {
       gaps.push({
         area: "Blocker ownership",
-        gap: `${kpis.blocked} blocked issue${kpis.blocked === 1 ? "" : "s"} in ${projectKey} lack an ETA in the evidence set`,
+        gap: `${kpis.blocked} blocked issue${kpis.blocked === 1 ? "" : "s"} in ${projectKey} — confirm owners and next steps before the next commit`,
         priority: kpis.blocked >= 3 ? "high" : "medium",
       });
     }

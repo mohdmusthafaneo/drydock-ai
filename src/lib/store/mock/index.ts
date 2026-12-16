@@ -26,6 +26,23 @@ import {
 } from "@/lib/store/mock/settings";
 import { mockReports } from "@/lib/store/mock/reports";
 import { mockRisk } from "@/lib/store/mock/risk";
+import {
+  EMPTY_APPROVALS,
+  EMPTY_ATTENTION,
+  EMPTY_AUDIT,
+  EMPTY_BRIEFING,
+  EMPTY_CERTIFICATE,
+  EMPTY_ESCAPES,
+  EMPTY_GOVERNANCE,
+  EMPTY_LEDGER,
+  EMPTY_OBSERVABILITY,
+  EMPTY_QA,
+  EMPTY_RELEASES,
+  EMPTY_REPORTS,
+  EMPTY_RISK,
+  EMPTY_STANDARD,
+} from "@/lib/store/mock/connexus-empty";
+import { sanitizeConnexusAppData } from "@/lib/store/mock/sanitize-connexus";
 import { TPT_OVERVIEW_DERIVED } from "@/lib/store/mock/tpt-overview-derived";
 import { CONNEXUS_OVERVIEW_DERIVED } from "@/lib/store/mock/connexus-overview-derived";
 import type { OverviewDerivedPack } from "@/lib/store/mock/overview-derived";
@@ -89,6 +106,7 @@ function assembleSeed(input: {
   productivityOrg: "tpt" | "connexus";
   codeAnalysis: AppData["codeAnalysis"];
 }): AppData {
+  const isConnexus = input.productivityOrg === "connexus";
   return {
     meta: {
       lastSyncAt: input.derived.lastSyncAt,
@@ -97,25 +115,27 @@ function assembleSeed(input: {
     user: input.user,
     dimensions: input.dimensions,
     overview: buildMockOverviewFromDerived(input.derived),
-    attention: mockAttention,
-    approvals: mockApprovals,
-    ledger: mockLedger,
-    briefing: mockBriefing,
-    certificate: mockCertificate,
-    standard: mockStandard,
-    escapes: mockEscapes,
-    qa: mockQa,
+    attention: isConnexus ? EMPTY_ATTENTION : mockAttention,
+    approvals: isConnexus ? EMPTY_APPROVALS : mockApprovals,
+    ledger: isConnexus ? EMPTY_LEDGER : mockLedger,
+    briefing: isConnexus ? EMPTY_BRIEFING : mockBriefing,
+    certificate: isConnexus ? EMPTY_CERTIFICATE : mockCertificate,
+    standard: isConnexus ? EMPTY_STANDARD : mockStandard,
+    escapes: isConnexus ? EMPTY_ESCAPES : mockEscapes,
+    qa: isConnexus ? EMPTY_QA : mockQa,
     codeAnalysis: input.codeAnalysis,
     deliveryAnalysis: buildMockDeliveryAnalysisFromDerived(input.derived),
     productivity: buildMockProductivityForOrg(input.derived, input.productivityOrg),
-    observability: mockObservability,
-    governance: mockGovernance,
-    releases: mockReleases,
-    integrations: buildMockIntegrations(input.derived),
-    audit: mockAudit,
+    observability: isConnexus ? EMPTY_OBSERVABILITY : mockObservability,
+    governance: isConnexus ? EMPTY_GOVERNANCE : mockGovernance,
+    releases: isConnexus ? EMPTY_RELEASES : mockReleases,
+    integrations: buildMockIntegrations(input.derived, {
+      includeObservabilityConnectors: !isConnexus,
+    }),
+    audit: isConnexus ? EMPTY_AUDIT : mockAudit,
     settings: input.settings,
-    reports: mockReports,
-    risk: mockRisk,
+    reports: isConnexus ? EMPTY_REPORTS : mockReports,
+    risk: isConnexus ? EMPTY_RISK : mockRisk,
   };
 }
 
@@ -134,7 +154,7 @@ export function seedTptAppData(): AppData {
 
 /** Connexus Overview mock (Jira CX export, single team). */
 export function seedConnexusAppData(): AppData {
-  return assembleSeed({
+  const seed = assembleSeed({
     org: { id: "org-connexus", name: "Connexus" },
     user: {
       name: "Connexus Admin",
@@ -150,6 +170,7 @@ export function seedConnexusAppData(): AppData {
     productivityOrg: "connexus",
     codeAnalysis: connexusCodeAnalysis,
   });
+  return sanitizeConnexusAppData(seed);
 }
 
 /**

@@ -65,7 +65,16 @@ export const NAV_FEATURE_FLAG_EMAIL_DISABLES: Record<
   string,
   readonly NavFeatureFlagId[]
 > = {
-  "connexus@neoito.com": ["nav.ai", "nav.qa", "nav.governance"],
+  "connexus@neoito.com": [
+    "nav.ai",
+    "nav.qa",
+    "nav.governance",
+    // Test-trust / AIDOS leftovers — not backed by Connexus GitHub/Jira evidence
+    "nav.briefing",
+    "nav.ledger",
+    "nav.approvals",
+    "nav.audit",
+  ],
 };
 
 function normalizeEmail(email?: string | null): string | null {
@@ -114,9 +123,10 @@ const EXTRA_PATH_PREFIXES: { prefix: string; flag: NavFeatureFlagId }[] = [
   { prefix: "/standard", flag: "nav.briefing" },
   { prefix: "/certificate", flag: "nav.briefing" },
   { prefix: "/escapes", flag: "nav.briefing" },
-  { prefix: "/risk", flag: "nav.dashboard" },
-  { prefix: "/reports", flag: "nav.dashboard" },
-  { prefix: "/attention", flag: "nav.dashboard" },
+  // Showcase leftovers — gate with briefing (disabled for Connexus), not Overview.
+  { prefix: "/risk", flag: "nav.briefing" },
+  { prefix: "/reports", flag: "nav.briefing" },
+  { prefix: "/attention", flag: "nav.briefing" },
   { prefix: "/discovery", flag: "nav.governance" },
   { prefix: "/delivery-dna", flag: "nav.governance" },
 ];
