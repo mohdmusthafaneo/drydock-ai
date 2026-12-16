@@ -30,10 +30,15 @@ const SPRINTS = [
   { id: "37", start: "2026-07-20", end: "2026-08-21" },
 ] as const;
 
-const AI_PCT = 33;
-const CODE_SCORE = Math.max(40, 100 - AI_PCT);
+function resolveAiPct(analysis: Analysis): number {
+  const fromReport = analysis.sprint40?.pullRequests?.aiRiskPctProxy;
+  return typeof fromReport === "number" && Number.isFinite(fromReport)
+    ? fromReport
+    : 33;
+}
 
 type Analysis = {
+  generatedAt?: string;
   heatmap: {
     bucketed0to4: {
       Commits: number[];
@@ -127,52 +132,51 @@ function replaceSprint40Heatmaps(
 
 function patchOverview(analysis: Analysis) {
   let src = readFileSync(OVERVIEW_PATH, "utf8");
+  const AI_PCT = resolveAiPct(analysis);
+  const CODE_SCORE = Math.max(40, 100 - AI_PCT);
   const { Commits, PRs, Deployments } = analysis.heatmap.bucketed0to4;
+  const syncAt = analysis.generatedAt ?? new Date().toISOString();
 
-  // Header note
   src = src.replace(
-    /Non-Jira rows \(AI code risk, compliance, commits\/PRs\/deployments\) remain mocked\./,
-    "GitHub heatmap (Commits/PRs/Deployments) + AI risk from Connexus-inc installation " +
-      "analysis (Sprint 40, hottest branches). Compliance remains mocked.",
+    / \* (Non-Jira rows[\s\S]*?|GitHub heatmap[\s\S]*?)\n/,
+    " * GitHub heatmap (Commits/PRs/Deployments) + AI risk from Connexus-inc installation " +
+      "analysis (Sprint 40, hottest branches). Compliance remains mocked.\n",
+  );
+  src = src.replace(
+    /"lastSyncAt": "[^"]+"/,
+    `"lastSyncAt": ${JSON.stringify(syncAt)}`,
   );
 
   src = replaceSprint40Heatmaps(src, Commits, PRs, Deployments);
 
-  // AI risk scalar
-  src = src.replace(/"ai": 5/g, `"ai": ${AI_PCT}`);
-
-  // Takeaways + footnotes
+  src = src.replace(/"ai": \d+/g, `"ai": ${AI_PCT}`);
   src = src.replace(
-    /"title": "AI code risk at 5%"/g,
+    /"title": "AI code risk at \d+%"/g,
     `"title": "AI code risk at ${AI_PCT}%"`,
   );
   src = src.replace(
     /"subtitle": "No high-risk areas"/g,
     `"subtitle": "From merged-PR title/body markers"`,
   );
-  // AI takeaway tone only (glyph </> + former success)
   src = src.replace(
-    /("id": "ai",[\s\S]*?"tone": )"success"/g,
+    /("id": "ai",[\s\S]*?"tone": )"(success|warning)"/g,
     `$1"warning"`,
   );
-
   src = src.replace(
-    /"footnote": "5% AI risk · mock"/g,
+    /"footnote": "\d+% AI risk · (mock|GitHub)"/g,
     `"footnote": "${AI_PCT}% AI risk · GitHub"`,
   );
-
-  // Code pillar score / progress for higher AI risk
   src = src.replace(
-    /"id": "code",\s*"name": "Code",\s*"score": 85,\s*"delta": 2,/g,
+    /"id": "code",\s*"name": "Code",\s*"score": \d+,\s*"delta": -?\d+,/g,
     `"id": "code",\n        "name": "Code",\n        "score": ${CODE_SCORE},\n        "delta": -18,`,
   );
   src = src.replace(
-    /("footnote": "33% AI risk · GitHub",\s*"progress": )85(,\s*"tone": )"good"/g,
+    /("footnote": "\d+% AI risk · GitHub",\s*"progress": )\d+(,\s*"tone": )"[^"]+"/g,
     `$1${CODE_SCORE}$2"steady"`,
   );
 
   writeFileSync(OVERVIEW_PATH, src);
-  console.log(`Patched overview heatmap + AI risk → ${OVERVIEW_PATH}`);
+  console.log(`Patched overview heatmap + AI risk (${AI_PCT}%) → ${OVERVIEW_PATH}`);
 }
 
 function initials(name: string): string {
@@ -393,6 +397,8 @@ function patchRepos(analysis: Analysis) {
 function main() {
   const analysis = JSON.parse(readFileSync(ANALYSIS, "utf8")) as Analysis;
   const prs = JSON.parse(readFileSync(PRS_PATH, "utf8")) as EnrichedPr[];
+  const AI_PCT = resolveAiPct(analysis);
+  const CODE_SCORE = Math.max(40, 100 - AI_PCT);
 
   patchOverview(analysis);
   const pack = buildProductivity(prs);

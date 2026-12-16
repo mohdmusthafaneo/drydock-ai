@@ -38,5 +38,6 @@ export const connexusCodeAnalysis: CodeAnalysisData = {
   availableRepos: getConnexusAvailableRepos(),
   availableAuthors: getConnexusAvailableAuthors(),
   aiRiskPctByTeam: { CONNEXUS: CONNEXUS_DEFAULT_AI_RISK_PCT },
+  // Overridden again after regenerate if AI mix changes; keep in sync via generator export.
   defaultAiRiskPct: CONNEXUS_DEFAULT_AI_RISK_PCT,
 };

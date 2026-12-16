@@ -8,7 +8,7 @@
  */
 import "dotenv/config";
 import { execSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { getInstallationToken } from "../src/lib/github-app-auth";
 import type {
@@ -20,9 +20,11 @@ import type {
 
 const ROOT = resolve(import.meta.dirname, "..");
 const DEST = "/tmp/drydock-connexus-hottest";
-const PRS_PATH = join(DEST, "ANALYSIS/merged-prs-sprint40.json");
+const PRS_PATH_ROLLING = join(DEST, "ANALYSIS/merged-prs-rolling.json");
+const PRS_PATH_FALLBACK = join(DEST, "ANALYSIS/merged-prs-sprint40.json");
 const OUT = resolve(ROOT, "src/lib/store/mock/connexus-code-analysis-snapshot.ts");
 const INSTALLATION_ID = 139621722;
+const AS_OF = new Date().toISOString().slice(0, 10);
 
 const REPOS: Array<{ name: string; branch: string }> = [
   { name: "connexus-web-api", branch: "dev" },
@@ -34,8 +36,10 @@ const REPOS: Array<{ name: string; branch: string }> = [
   { name: "connexus-qa-automation", branch: "dev" },
 ];
 
-const SINCE = "2026-08-21"; // ~90d before Sprint 40 end for range filters
-const UNTIL = "2026-11-20";
+const UNTIL = AS_OF;
+const SINCE = new Date(Date.parse(`${AS_OF}T00:00:00Z`) - 90 * 86400000)
+  .toISOString()
+  .slice(0, 10);
 
 type EnrichedPr = {
   repo: string;
@@ -220,7 +224,9 @@ function serialize(value: unknown): string {
 }
 
 async function main() {
-  const enriched = JSON.parse(readFileSync(PRS_PATH, "utf8")) as EnrichedPr[];
+  const prsPath = existsSync(PRS_PATH_ROLLING) ? PRS_PATH_ROLLING : PRS_PATH_FALLBACK;
+  console.error(`Using PRs from ${prsPath} (asOf=${AS_OF}, since=${SINCE})`);
+  const enriched = JSON.parse(readFileSync(prsPath, "utf8")) as EnrichedPr[];
   const token = await getInstallationToken(INSTALLATION_ID);
 
   console.error("Collecting commits from clones...");
@@ -252,14 +258,13 @@ async function main() {
       additions: pr.additions ?? 0,
       jiraKeys,
     });
-    // Limit file fetches to keep runtime reasonable — top by size + all reviewed
-    const shouldFetchFiles =
-      i <= 80 || (pr.additions ?? 0) > 500 || !pr.unreviewed;
+    // Cap file fetches — newest / largest first (list is newest-merged first)
+    const shouldFetchFiles = i <= 120 || (pr.additions ?? 0) > 2000;
     const files = shouldFetchFiles
       ? await fetchPrFiles(pr.repo, pr.number, token)
       : [];
     if (shouldFetchFiles && i % 10 === 0) {
-      await new Promise((r) => setTimeout(r, 150));
+      await new Promise((r) => setTimeout(r, 120));
     }
 
     pullRequests.push({
@@ -322,7 +327,7 @@ const CONNEXUS_COMMITS: CodeAnalysisCommit[] = ${serialize(commits)};
 
 const CONNEXUS_AUTHORS = ${serialize(authors)} as const;
 
-function inRange(iso: string, range: TimeRange, asOf = "2026-11-20T23:59:59Z"): boolean {
+function inRange(iso: string, range: TimeRange, asOf = "${AS_OF}T23:59:59Z"): boolean {
   const end = Date.parse(asOf);
   const start =
     range === "7d"
@@ -371,7 +376,11 @@ export function getConnexusAvailableAuthors(): string[] {
   return [...CONNEXUS_AUTHORS];
 }
 
-export const CONNEXUS_DEFAULT_AI_RISK_PCT = 33;
+export const CONNEXUS_DEFAULT_AI_RISK_PCT = ${Math.round(
+    (pullRequests.filter((p) => p.attribution !== "human_only").length /
+      Math.max(1, pullRequests.length)) *
+      100,
+  )};
 `;
 
   writeFileSync(OUT, body);
