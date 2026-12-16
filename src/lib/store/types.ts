@@ -221,7 +221,13 @@ export type RiskData = {
 export type AppData = {
   meta: AppDataMeta;
   org: { id: string; name: string };
-  user: { name: string; greetingName: string; role: UserRole | string };
+  user: {
+    name: string;
+    greetingName: string;
+    role: UserRole | string;
+    /** Login email when known — used for per-email feature flags in client UI. */
+    email?: string;
+  };
   dimensions: AppDimensions;
   overview: OverviewData;
   attention: AttentionData;

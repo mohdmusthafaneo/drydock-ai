@@ -66,11 +66,14 @@ export function AuthorBreakdown({
   onSelectAuthor,
   selectedAuthor,
   compact = false,
+  activityNoun = "PRs",
 }: {
   items: { login: string; aiLinesPct: number; commits: number }[];
   onSelectAuthor?: (login: string) => void;
   selectedAuthor?: string | null;
   compact?: boolean;
+  /** Label for the activity count column (PR rollup vs commit rollup). */
+  activityNoun?: "PRs" | "Commits";
 }) {
   const visibleItems = compact ? items.slice(0, 5) : items.slice(0, 8);
 
@@ -88,7 +91,7 @@ export function AuthorBreakdown({
             <thead>
               <tr className="border-b border-border text-left text-xs text-muted">
                 <th className="pb-2 font-medium">Author</th>
-                <th className="pb-2 font-medium">Commits</th>
+                <th className="pb-2 font-medium">{activityNoun}</th>
                 {!compact && <th className="pb-2 text-right font-medium">AI lines</th>}
               </tr>
             </thead>

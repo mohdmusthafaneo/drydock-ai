@@ -65,11 +65,15 @@ export function ScoreBreakdownCard({
               Score breakdown
             </CardTitle>
             <InfoTip
-              definition="The four pillars of engineering productivity. Deltas are week-over-week when snapshots exist."
-              evidenceSource="Delivery, code, QA, and compliance signals"
+              definition="Engineering productivity pillars for this workspace. Deltas are week-over-week when snapshots exist."
+              evidenceSource="Delivery and code signals (plus QA/compliance when enabled)"
             />
           </div>
-          <p className="text-[11px] text-muted">The 4 pillars of engineering productivity</p>
+          <p className="text-[11px] text-muted">
+            {pillars.length === 1
+              ? "1 pillar of engineering productivity"
+              : `The ${pillars.length} pillars of engineering productivity`}
+          </p>
         </div>
         <OverviewLink
           href={primaryHref}
@@ -78,7 +82,12 @@ export function ScoreBreakdownCard({
           View details
         </OverviewLink>
       </div>
-      <div className="mt-3 grid gap-[11px] sm:grid-cols-2 xl:grid-cols-4">
+      <div
+        className={cn(
+          "mt-3 grid gap-[11px] sm:grid-cols-2",
+          pillars.length >= 4 ? "xl:grid-cols-4" : pillars.length === 3 ? "xl:grid-cols-3" : "xl:grid-cols-2",
+        )}
+      >
         {pillars.map((pillar) => {
           const meta = PILLAR_META[pillar.id] ?? {
             tone: "bg-accent-soft text-accent",

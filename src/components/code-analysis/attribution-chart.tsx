@@ -11,8 +11,11 @@ const ORDER: AiAttribution[] = ["human_only", "ai_assisted", "ai_generated", "un
 
 export function AttributionChart({
   attribution,
+  countNoun = "PRs",
 }: {
   attribution: CodeAnalysisSnapshot["attribution"];
+  /** Unit behind attribution counts — PRs when rolled up from PR classification. */
+  countNoun?: "PRs" | "commits";
 }) {
   const totalLines = ORDER.reduce((n, k) => n + attribution[k].lines, 0);
   const segments = ORDER.map((key) => {
@@ -81,7 +84,9 @@ export function AttributionChart({
                 </span>
                 <span className="tabular-nums text-primary">
                   {Math.round(seg.pct)}%
-                  <span className="ml-1.5 text-xs text-muted">({seg.count} commits)</span>
+                  <span className="ml-1.5 text-xs text-muted">
+                    ({seg.count} {countNoun})
+                  </span>
                 </span>
               </li>
             ))}

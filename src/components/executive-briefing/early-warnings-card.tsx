@@ -102,10 +102,10 @@ export function EarlyWarningsCard({ predictions, lastEvaluatedAt }: Props) {
       )}
 
       <Link
-        href="/governance"
+        href="/delivery-analysis"
         className="inline-flex text-[14px] font-medium text-rust underline-offset-4 hover:underline"
       >
-        View governance & compliance context
+        View delivery evidence →
       </Link>
     </section>
   );

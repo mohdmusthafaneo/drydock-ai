@@ -86,12 +86,12 @@ export function DeliveryConfidenceCard({
               Delivery confidence
             </CardTitle>
             <InfoTip
-              definition="Weighted composite of delivery, code, QA, and governance signals for the active sprint. Open Delivery for a plain-English breakdown of how the score is derived."
-              evidenceSource="Jira sprint + code analysis + compliance"
+              definition="Weighted composite of delivery and code signals for the active sprint (QA/compliance when those surfaces are enabled). Open Delivery for a plain-English breakdown of how the score is derived."
+              evidenceSource="Jira sprint + code analysis"
             />
           </div>
           <p className="mt-1 text-[12px] text-muted">
-            Based on delivery, code, QA, and governance signals
+            Based on delivery and code signals for this workspace
           </p>
         </div>
         <Select value={teamKey ?? "all"} onValueChange={onTeamChange}>

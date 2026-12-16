@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { AlertTriangle, Info } from "lucide-react";
 import type { PrometheusOperationalSignal } from "@/lib/observability-analysis/types";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -83,9 +82,6 @@ export function OperationalSignalsCard({ signals }: { signals: PrometheusOperati
             +{signals.length - 3} more in Signals tab
           </p>
         )}
-        <Link href="/recommendations" className="mt-3 inline-block text-xs text-brand hover:underline">
-          View recommendations →
-        </Link>
       </CardContent>
     </Card>
   );

@@ -161,12 +161,6 @@ function OverviewTab({ snapshot }: { snapshot: DeliveryAnalysisSnapshot }) {
         <Link href="/integrations" className="text-brand hover:underline">
           Integrations →
         </Link>
-        <Link href="/workflow" className="text-brand hover:underline">
-          Workflow center →
-        </Link>
-        <Link href="/recommendations" className="text-brand hover:underline">
-          Recommendations →
-        </Link>
       </div>
     </div>
   );

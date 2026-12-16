@@ -52,6 +52,7 @@ export async function PlatformShell({
       name: session.name,
       greetingName,
       role: session.role,
+      email: session.email,
     },
   };
 

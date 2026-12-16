@@ -65,7 +65,7 @@ export const NAV_FEATURE_FLAG_EMAIL_DISABLES: Record<
   string,
   readonly NavFeatureFlagId[]
 > = {
-  "connexus@neoito.com": ["nav.ai", "nav.qa"],
+  "connexus@neoito.com": ["nav.ai", "nav.qa", "nav.governance"],
 };
 
 function normalizeEmail(email?: string | null): string | null {

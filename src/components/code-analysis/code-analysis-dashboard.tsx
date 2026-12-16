@@ -20,7 +20,6 @@ import { GovernanceSignalsCard } from "@/components/code-analysis/governance-sig
 import { ComplianceFindingsPanel } from "@/components/governance/compliance-findings-panel";
 import type { ComplianceFindingView } from "@/lib/compliance/types";
 import {
-  selectAiRiskPct,
   useAppData,
   useFilters,
   useSetFilter,
@@ -49,7 +48,6 @@ export function CodeAnalysisDashboard({
       s.data.integrations.items.find((i) => i.provider.toLowerCase() === "jira")
         ?.siteUrl ?? "",
   );
-  const aiRiskPct = useAppData(selectAiRiskPct);
   const storeFilters = useFilters();
   const setFilter = useSetFilter();
 
@@ -91,23 +89,19 @@ export function CodeAnalysisDashboard({
       byAuthor = byAuthor.filter((a) => a.login === filters.author);
     }
 
+    // Keep KPI / AI-risk line % aligned with PR-based attribution (not a separate mock override).
     return {
       ...storeSnapshot,
       pullRequests,
       commits,
       byRepo,
       byAuthor,
-      kpis: {
-        ...storeSnapshot.kpis,
-        aiLinesPct: aiRiskPct,
-      },
       aiRisk: {
         ...storeSnapshot.aiRisk,
-        aiLinesPct: aiRiskPct,
-        highRiskCount: 0,
+        aiLinesPct: storeSnapshot.kpis.aiLinesPct,
       },
     };
-  }, [aiRiskPct, allRepos.length, filters.author, filters.repos, storeSnapshot]);
+  }, [allRepos.length, filters.author, filters.repos, storeSnapshot]);
 
   const governanceHighlights = useMemo(
     () =>

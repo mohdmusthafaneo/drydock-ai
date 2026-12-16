@@ -151,6 +151,7 @@ export function DeliveryAnalysisDashboard({
 }: Props) {
   const storeSnapshot = useAppData((s) => selectDeliveryAnalysisSnapshot(s));
   const organizationName = useAppData((s) => s.data.org.name);
+  const viewerEmail = useAppData((s) => s.data.user.email);
   const overviewModel = useAppData((s) => selectOverviewModel(s));
   const deliveryConfidence = overviewModel.deliveryConfidence;
   const dimensions = useAppData((s) => s.data.dimensions);
@@ -388,7 +389,12 @@ export function DeliveryAnalysisDashboard({
             <ScoreDerivationPanel derivation={deliveryConfidence.derivation} />
           )}
 
-          {snapshot.jiraHygiene && <JiraHygieneBanner hygiene={snapshot.jiraHygiene} />}
+          {snapshot.jiraHygiene && (
+            <JiraHygieneBanner
+              hygiene={snapshot.jiraHygiene}
+              viewerEmail={viewerEmail}
+            />
+          )}
 
           <p className="text-xs text-muted">
             {snapshot.rangeLabel}
@@ -422,8 +428,12 @@ export function DeliveryAnalysisDashboard({
               scopeMode={snapshot.scopeMode}
             />
 
-            {snapshot.jiraHygiene?.findings.length ? (
-              <JiraHygieneFindingsCard findings={snapshot.jiraHygiene.findings} />
+            {snapshot.jiraHygiene?.findings.length &&
+            !snapshot.jiraHygiene.degradesTrust ? (
+              <JiraHygieneFindingsCard
+                findings={snapshot.jiraHygiene.findings}
+                viewerEmail={viewerEmail}
+              />
             ) : null}
 
             <AnalysisTabs snapshot={snapshot} />

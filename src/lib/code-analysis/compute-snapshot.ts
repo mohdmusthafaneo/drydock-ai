@@ -64,10 +64,19 @@ function computeKpis(
   prs: CodeAnalysisPullRequest[],
   commits: CodeAnalysisCommit[],
 ): CodeAnalysisSnapshot["kpis"] {
-  const totalLines = commits.reduce((n, c) => n + c.additions, 0);
-  const aiLines = commits
-    .filter((c) => isAiAttribution(c.attribution))
-    .reduce((n, c) => n + c.additions, 0);
+  // Prefer PR line attribution when PRs exist — matches the PR table badges.
+  // Commit markers are often missing even when PR titles/bodies carry AI signals.
+  const usePrLines = prs.length > 0;
+  const totalLines = usePrLines
+    ? prs.reduce((n, p) => n + p.linesAdded, 0)
+    : commits.reduce((n, c) => n + c.additions, 0);
+  const aiLines = usePrLines
+    ? prs
+        .filter((p) => isAiAttribution(p.attribution))
+        .reduce((n, p) => n + p.linesAdded, 0)
+    : commits
+        .filter((c) => isAiAttribution(c.attribution))
+        .reduce((n, c) => n + c.additions, 0);
   const aiCommits = commits.filter((c) => isAiAttribution(c.attribution)).length;
   const aiPrs = prs.filter((p) => isAiAttribution(p.attribution)).length;
   const highAiPrs = prs.filter((p) => isAiAttribution(p.attribution));
@@ -488,26 +497,56 @@ export function computeCodeAnalysisSnapshot(input: {
     unknown: { count: 0, lines: 0 },
   };
 
-  for (const c of commits) {
-    attribution[c.attribution].count += 1;
-    attribution[c.attribution].lines += c.additions;
+  // Prefer PR classification for the attribution chart when PRs are present so
+  // the donut matches PR-row badges (e.g. "Fully AI-generated · 86%").
+  const attributionFromPrs = prs.length > 0;
+  if (attributionFromPrs) {
+    for (const p of prs) {
+      attribution[p.attribution].count += 1;
+      attribution[p.attribution].lines += p.linesAdded;
+    }
+  } else {
+    for (const c of commits) {
+      attribution[c.attribution].count += 1;
+      attribution[c.attribution].lines += c.additions;
+    }
   }
 
   const byRepoMap = new Map<string, { ai: number; total: number }>();
-  for (const c of commits) {
-    const cur = byRepoMap.get(c.repo) ?? { ai: 0, total: 0 };
-    cur.total += c.additions;
-    if (isAiAttribution(c.attribution)) cur.ai += c.additions;
-    byRepoMap.set(c.repo, cur);
+  if (attributionFromPrs) {
+    for (const p of prs) {
+      const cur = byRepoMap.get(p.repo) ?? { ai: 0, total: 0 };
+      cur.total += p.linesAdded;
+      if (isAiAttribution(p.attribution)) cur.ai += p.linesAdded;
+      byRepoMap.set(p.repo, cur);
+    }
+  } else {
+    for (const c of commits) {
+      const cur = byRepoMap.get(c.repo) ?? { ai: 0, total: 0 };
+      cur.total += c.additions;
+      if (isAiAttribution(c.attribution)) cur.ai += c.additions;
+      byRepoMap.set(c.repo, cur);
+    }
   }
 
   const byAuthorMap = new Map<string, { ai: number; total: number; commits: number }>();
-  for (const c of commits) {
-    const cur = byAuthorMap.get(c.author) ?? { ai: 0, total: 0, commits: 0 };
-    cur.commits += 1;
-    cur.total += c.additions;
-    if (isAiAttribution(c.attribution)) cur.ai += c.additions;
-    byAuthorMap.set(c.author, cur);
+  if (attributionFromPrs) {
+    // Author AI% from PRs; activity count is PR count (chart label: PRs).
+    for (const p of prs) {
+      const cur = byAuthorMap.get(p.author) ?? { ai: 0, total: 0, commits: 0 };
+      cur.commits += 1;
+      cur.total += p.linesAdded;
+      if (isAiAttribution(p.attribution)) cur.ai += p.linesAdded;
+      byAuthorMap.set(p.author, cur);
+    }
+  } else {
+    for (const c of commits) {
+      const cur = byAuthorMap.get(c.author) ?? { ai: 0, total: 0, commits: 0 };
+      cur.commits += 1;
+      cur.total += c.additions;
+      if (isAiAttribution(c.attribution)) cur.ai += c.additions;
+      byAuthorMap.set(c.author, cur);
+    }
   }
 
   const toolMap = new Map<string, CodeAnalysisSnapshot["tools"][0]>();

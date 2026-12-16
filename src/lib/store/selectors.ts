@@ -1,4 +1,6 @@
 import { resolve, pick } from "@/lib/store/dimensions";
+import { isNavFeatureEnabled, isNavPathEnabled } from "@/lib/feature-flags";
+import { buildMockScoreDerivation } from "@/lib/overview/score-derivation";
 import type {
   AppStoreState,
   OverviewDashboardModel,
@@ -32,8 +34,32 @@ function sprintChipLabel(sprint: OverviewSprintOption): string {
  * Resolve filter-aware Overview leaf into a full OverviewDashboardModel
  * with shell fields (greeting, sprint picker, teams, lastSyncAt).
  */
+function overviewPathEnabled(href: string, email?: string | null): boolean {
+  const path = href.split(/[?#]/)[0] || href;
+  return isNavPathEnabled(path, email);
+}
+
+function filterOverviewForViewer<T extends { id: string; href?: string }>(
+  items: T[],
+  email?: string | null,
+): T[] {
+  return items.filter((item) => {
+    if (item.id === "compliance") {
+      return isNavFeatureEnabled("nav.governance", email);
+    }
+    if (item.id === "qa") {
+      return isNavFeatureEnabled("nav.qa", email);
+    }
+    if (item.href) {
+      return overviewPathEnabled(item.href, email);
+    }
+    return true;
+  });
+}
+
 export function selectOverviewModel(state: AppStoreState): OverviewDashboardModel {
   const { data, filters } = state;
+  const email = data.user.email;
   const sprintId = filters.sprint ?? defaultSprintId(state);
   const leaf = resolve(data.overview, {
     team: filters.team,
@@ -49,6 +75,32 @@ export function selectOverviewModel(state: AppStoreState): OverviewDashboardMode
     /Sprint \d+/g,
     sprint.name,
   );
+
+  const pillars = filterOverviewForViewer(leaf.pillars, email);
+  const keyTakeaways = filterOverviewForViewer(leaf.keyTakeaways, email);
+
+  const completionMetric = leaf.deliveryConfidence.metrics.find(
+    (m) => m.id === "completion",
+  );
+  const blockedMetric = leaf.deliveryConfidence.metrics.find(
+    (m) => m.id === "blocked",
+  );
+  const spilloverMetric = leaf.deliveryConfidence.metrics.find(
+    (m) => m.id === "spillover",
+  );
+  const [doneRaw, totalRaw] = String(completionMetric?.annotation ?? "0 / 0")
+    .split("/")
+    .map((part) => Number(part.trim()));
+  const derivation = buildMockScoreDerivation({
+    score: leaf.deliveryConfidence.score,
+    band: leaf.deliveryConfidence.band,
+    completion: completionMetric?.progress ?? 0,
+    done: Number.isFinite(doneRaw) ? doneRaw : 0,
+    total: Number.isFinite(totalRaw) ? totalRaw : 0,
+    blocked: Number(blockedMetric?.value ?? 0),
+    spillover: Number(spilloverMetric?.value ?? 0),
+    pillars,
+  });
 
   return {
     greetingName: data.user.greetingName,
@@ -66,9 +118,10 @@ export function selectOverviewModel(state: AppStoreState): OverviewDashboardMode
     deliveryConfidence: {
       ...leaf.deliveryConfidence,
       caption,
+      derivation,
     },
-    keyTakeaways: leaf.keyTakeaways,
-    pillars: leaf.pillars,
+    keyTakeaways,
+    pillars,
     deliveryTrend: leaf.deliveryTrend,
     burndown: leaf.burndown,
     heatmap: leaf.heatmap,

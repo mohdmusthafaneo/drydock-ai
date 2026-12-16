@@ -113,15 +113,6 @@ function OverviewTab({ snapshot }: { snapshot: ObservabilityAnalysisSnapshot }) 
         <Link href="/integrations" className="text-brand hover:underline">
           Integrations →
         </Link>
-        <Link href="/devops" className="text-brand hover:underline">
-          DevOps intelligence →
-        </Link>
-        <Link href="/incidents" className="text-brand hover:underline">
-          Incidents →
-        </Link>
-        <Link href="/recommendations" className="text-brand hover:underline">
-          Recommendations →
-        </Link>
       </div>
     </div>
   );

@@ -14,6 +14,7 @@ import {
   selectProductivitySnapshot,
   useAppData,
 } from "@/lib/store";
+import { isNavFeatureEnabled } from "@/lib/feature-flags";
 import type { CursorAiSnapshot } from "@/lib/cursor-api/types";
 import type { ProductivitySnapshot } from "@/lib/productivity/types";
 import { cn } from "@/lib/utils";
@@ -42,9 +43,13 @@ function aiSnapshotEqual(a: CursorAiSnapshot, b: CursorAiSnapshot): boolean {
 export function ProductivityDashboard({ className }: { className?: string }) {
   const snapshot = useAppData(selectProductivitySnapshot, snapshotEqual);
   const aiSnapshot = useAppData(selectAiSnapshot, aiSnapshotEqual);
+  const viewerEmail = useAppData((s) => s.data.user.email);
   // Avoid SSR/client filter-timing mismatches (URL sync runs after mount).
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
+
+  // Connexus (and any email with nav.ai disabled) hides the synthetic token table.
+  const showAiTokenUsage = isNavFeatureEnabled("nav.ai", viewerEmail);
 
   return (
     <div
@@ -53,7 +58,11 @@ export function ProductivityDashboard({ className }: { className?: string }) {
     >
       <PageHeader
         title="Productivity"
-        description="Per-contributor delivery metrics and AI token spend for this sprint."
+        description={
+          showAiTokenUsage
+            ? "Per-contributor delivery metrics and AI token spend for this sprint."
+            : "Per-contributor delivery metrics for this sprint."
+        }
         className="mb-[18px] [&_p]:mt-[5px]"
       />
 
@@ -65,7 +74,9 @@ export function ProductivityDashboard({ className }: { className?: string }) {
 
           <ProductivityContributorTable snapshot={snapshot} />
 
-          <ProductivityAiTokensTable rows={aiSnapshot.contributors} />
+          {showAiTokenUsage ? (
+            <ProductivityAiTokensTable rows={aiSnapshot.contributors} />
+          ) : null}
 
           <div className="grid gap-3 lg:grid-cols-2">
             <ProductivityThroughputCard points={snapshot.throughputTrend} />
